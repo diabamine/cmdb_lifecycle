@@ -1,5 +1,6 @@
 """Turn master-catalog rows (one row per release cycle) into products with releases, plus a normalised name index."""
-from collections import defaultdict
+import math
+from collections import Counter, defaultdict
 from datetime import date
 
 from cmdb.matching.normalize import norm, norm_vendor
@@ -20,6 +21,8 @@ class CatalogIndex:
         self.products = {}
         self.names = defaultdict(set)
         self.keys = []          # all normalised names, the corpus for fuzzy search
+        self.idf = {}           # token -> rarity weight, derived from the catalog itself
+        self.postings = defaultdict(set)   # token -> normalised names containing it
 
 
 def make_release(row):
@@ -80,4 +83,9 @@ def build_index(catalog):
             if key:
                 index.names[key].add(product_id)
     index.keys = list(index.names)
+    document_frequency = Counter(token for key in index.keys for token in set(key.split()))
+    index.idf = {token: math.log(len(index.keys) / count) for token, count in document_frequency.items()}
+    for key in index.keys:
+        for token in key.split():
+            index.postings[token].add(key)
     return index

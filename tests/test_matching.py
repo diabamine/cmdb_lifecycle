@@ -250,3 +250,19 @@ def test_release_names_in_product_and_mysql_documents():
     assert run(catalog, product="Adobe InCopy CS6", version="8.0")["matched_cycle"] == "CS6"
     assert run(catalog, vendor="Oracle", product="MySQL Documents 8.0", version="8.0.36")["eol_date"] == "2026-04-30"
 
+
+def test_rare_token_match_handles_prefix_and_extra_model_tokens():
+    catalog = [cat_row("v:lenovo:hs23", "BladeCenter HS23", "7875", vendor="lenovo", source="eosl.ai"),
+               cat_row("v:ibm:hs23", "BladeCenter HS23", "7875", vendor="ibm", source="eosl.date"),
+               cat_row("v:ibm:hs23e", "BladeCenter HS23E", "8038", vendor="ibm", source="eosl.date"),
+               cat_row("v:dell:gen5a", "Avamar Data Store Gen5A", "x", vendor="dell"),
+               cat_row("v:dell:gen4", "Avamar Data Store Gen4", "x", vendor="dell"),
+               cat_row("v:acme:noise", "Data Store Manager", "1", vendor="acme")]
+    for vendor, expected in (("Lenovo", "v:lenovo:hs23"), ("IBM", "v:ibm:hs23")):
+        result = run(catalog, vendor=vendor, product="Blade HS23")
+        assert result["product_id"] == expected and result["match_method"] == "tokens"
+    assert run(catalog, vendor="IBM", product="Blade HS23E")["product_id"] == "v:ibm:hs23e"      # hs23 != hs23e
+    avamar = run(catalog, vendor="Dell", product="Avamar Gen5A M25 Data node 3")
+    assert avamar["product_id"] == "v:dell:gen5a" and avamar["review"]                           # anchored: review, not auto
+    assert run(catalog, vendor="Dell", product="Avamar Gen6 node 1")["product_id"] != "v:dell:gen5a"
+    assert run(catalog, product="Data node")["match_method"] == "none"                           # generic words alone are no identity

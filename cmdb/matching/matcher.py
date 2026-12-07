@@ -1,4 +1,4 @@
-"""Public matching API. Cascade: human alias -> package distro -> exact (normalised) -> fuzzy with vendor signal, then version -> cycle.
+"""Public matching API. Cascade: human alias -> package distro -> exact (normalised) -> fuzzy with vendor signal -> rare-token match, then version -> cycle.
 Takes and returns plain dicts; never imports streamlit or pandas."""
 import csv
 from collections import defaultdict
@@ -16,6 +16,7 @@ from cmdb.schema import MATCH_COLUMNS
 
 AUTO, REVIEW = 90, 85    # score thresholds: >= AUTO is auto-accepted, >= REVIEW goes to a human
 ALIAS_FIELDS = ["vendor", "product", "target_id"]
+TOKEN_EXTRA_PENALTY = 25    # points lost when the whole query weight is unexplained by the catalog name
 
 # Confidence per kind of spelling that matched exactly.
 RULE_CONFIDENCE = {"rollup": 92, "rollup-lang": 91, "rule": 95}
@@ -120,6 +121,51 @@ def find_fuzzy(index, kinds, vendor_key, trace):
     return None
 
 
+def find_tokens(index, kinds, vendor_key, trace):
+    """Rare-token match, for names the character-based fuzzy step under-scores ("Blade HS23" vs "BladeCenter HS23").
+    Token weights are IDF computed from the catalog, so nothing is hand-listed. Rules:
+      - every model token (has a digit) of the catalog name must be in the query; the query may carry extras (node 3, M25)
+      - a query word of 4+ letters may be a prefix of a catalog word (blade -> bladecenter)
+      - score = share of the name's weight the query explains, minus a penalty for query weight left unexplained
+      - model + the name's rarest word matched = 'anchored': at least review, never auto-accepted"""
+    best, unseen = None, max(index.idf.values(), default=0)
+    for candidate, kind in kinds.items():
+        if kind not in ("raw", "cleaned"):
+            continue
+        words, models = candidate.split(), digit_tokens(candidate)
+        for key in {k for w in words for k in index.postings.get(w, ())}:
+            key_tokens = key.split()
+            if not digit_tokens(key) <= models:
+                continue                      # different model / generation
+            hit_key, hit_query = set(), set()
+            for token in key_tokens:
+                for word in words:
+                    if word == token or (len(word) >= 4 and token.startswith(word)):
+                        hit_key.add(token); hit_query.add(word); break
+            if not any(digit_tokens(t) for t in hit_key) and len(hit_key) < 2:
+                continue                      # one generic word is not an identity
+            explained = sum(index.idf[t] for t in hit_key) / sum(index.idf[t] for t in key_tokens)
+            extra = (sum(index.idf.get(w, unseen) for w in words if w not in hit_query)
+                     / sum(index.idf.get(w, unseen) for w in words))
+            score = 100 * explained - TOKEN_EXTRA_PENALTY * extra
+            plain = [t for t in key_tokens if not digit_tokens(t)]
+            brand = max(plain, key=index.idf.get) if plain else None
+            anchored = bool(digit_tokens(key)) and brand in hit_key and digit_tokens(key) <= hit_key
+            if anchored:
+                score = max(score, REVIEW + 1)
+            product_id = pick_product(index, index.names[key], vendor_key)
+            vendor = index.products[product_id]["vendor"]
+            bonus = (4 if vend_ok(norm_vendor(vendor), vendor_key) else -6) if vendor_key and vendor else 0
+            total = min(score + bonus, AUTO - 1) if anchored else score + bonus
+            if trace is not None:
+                trace["tokens"].append((key, round(explained, 2), round(extra, 2), round(total, 1)))
+            if not best or total > best[1]:
+                best = (product_id, total)
+    if best and best[1] >= REVIEW:
+        return best[0], "tokens", round(min(best[1], 97), 1)
+    return None
+
+
 def find_product(index, query, aliases, trace=None):
     """-> (product_id or None, method, confidence). method 'alias-none' = a human said it is not a catalog product."""
     kinds = name_candidates(query)
@@ -127,7 +173,7 @@ def find_product(index, query, aliases, trace=None):
     if vendor_key in GENERIC_VENDORS:
         vendor_key = ""                       # "Ubuntu Developers" says nothing about the product
     if trace is not None:
-        trace.update(candidates=list(kinds), kinds=kinds, vendor_key=vendor_key, alias=None, exact=None, fuzzy=[])
+        trace.update(candidates=list(kinds), kinds=kinds, vendor_key=vendor_key, alias=None, exact=None, fuzzy=[], tokens=[])
 
     target = find_alias(query, vendor_key, aliases)       # human decisions win
     if target == "-" or target in index.products:
@@ -140,7 +186,10 @@ def find_product(index, query, aliases, trace=None):
         ids = index.names.get(norm(distro[0]))
         return (pick_product(index, ids, ""), "distro", 95) if ids else (None, "none", 0)
 
-    found = find_exact(index, kinds, vendor_key, trace) or find_fuzzy(index, kinds, vendor_key, trace)
+    found = find_exact(index, kinds, vendor_key, trace)
+    if not found:
+        fuzzy = find_fuzzy(index, kinds, vendor_key, trace)
+        found = fuzzy if fuzzy and fuzzy[2] >= AUTO else find_tokens(index, kinds, vendor_key, trace) or fuzzy
     return found or (None, "none", 0)
 
 
