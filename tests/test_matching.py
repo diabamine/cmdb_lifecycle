@@ -218,3 +218,35 @@ def test_package_takes_eol_of_its_distro():
     assert (result["product_id"], result["match_method"], result["matched_cycle"]) == ("p:rhel", "distro", "7")
     assert result["eol_date"] == "2024-06-30"
     assert run(catalog[:1], product="zip", version="3.0-11.el7")["match_method"] == "none"   # never the package's own
+
+
+def test_centos_build_takes_eol_of_centos():
+    catalog = [cat_row("p:centos", "CentOS", "7"), cat_row("p:rhel", "Red Hat Enterprise Linux", "7")]
+    for version in ("3.0-11.el7.centos", "3.0-11.el7.centos.14", "3.0-11.el7_9.centos"):
+        assert run(catalog, product="zip", version=version)["product_id"] == "p:centos"
+    assert run(catalog, product="zip", version="3.0-11.el7_9")["product_id"] == "p:rhel"
+
+
+def test_citrix_component_alias_and_ltsr_cycle():
+    catalog = [cat_row("c", "Citrix Virtual Apps and Desktops", cycle, vendor="citrix", source="citrix",
+                       aliases="Studio|Trust Service", eol=eol) for cycle, eol in (("2203 LTSR", "2027-03-23"), ("2402 LTSR", "2029-04-15"))]
+    result = run(catalog, vendor="Citrix", product="Trust Service", version="2203")
+    assert result["matched_product"] == "Citrix Virtual Apps and Desktops"
+    assert result["matched_cycle"] == "2203 LTSR" and result["eol_date"] == "2027-03-23"
+
+
+def test_partial_version_list_never_lends_dates():
+    catalog = [cat_row("r", "MySQL Router", "2.x", vendor="oracle", source="manual:mysql.csv", category="software-versioned",
+                       eol="2018-11-26")]
+    result = run(catalog, vendor="Oracle", product="MySQL Router", version="8.4.0")
+    assert result["matched_product"] == "MySQL Router" and result["eol_date"] == ""
+    assert result["lifecycle_status"] == "VERSION_UNKNOWN"
+
+
+def test_release_names_in_product_and_mysql_documents():
+    catalog = [cat_row("m", "MATLAB", "R2023a", vendor="mathworks"), cat_row("a", "Adobe InCopy", "CS6", vendor="adobe"),
+               cat_row("s", "MySQL", "8.0", vendor="oracle", eol="2026-04-30")]
+    assert run(catalog, product="MATLAB R2023a")["matched_cycle"] == "R2023a"
+    assert run(catalog, product="Adobe InCopy CS6", version="8.0")["matched_cycle"] == "CS6"
+    assert run(catalog, vendor="Oracle", product="MySQL Documents 8.0", version="8.0.36")["eol_date"] == "2026-04-30"
+

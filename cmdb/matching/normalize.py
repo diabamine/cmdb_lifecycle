@@ -23,7 +23,7 @@ NOISE_PATTERNS = [re.compile(p) for p in NOISE_PHRASES]
 # Locale / architecture suffix: "(hu)", "(es-MX)", "(MSIX)"
 LOCALE_RE = re.compile(r"\s*\((?:[a-z]{2,3}(?:-[A-Za-z0-9]{2,4})?|msix|x86|x64|arm64)\)\s*$", re.I)
 VENDOR_PREFIXES = ("microsoft", "mozilla", "oracle", "google", "adobe", "apple", "vmware", "red hat", "jetbrains",
-                   "apache", "ibm", "cisco", "juniper", "citrix")
+                   "apache", "ibm", "cisco", "juniper", "citrix", "autodesk")
 
 # Vendor naming habits: (regex on the normalised name, replacement).
 VENDOR_RULES = [
@@ -31,6 +31,7 @@ VENDOR_RULES = [
     (r"^(?:microsoft )?visual studio (?:build ?tools|community|professional|enterprise) (\d{4}).*", r"visual studio \1"),
     (r"^java (?:tm )?se (?:development kit|runtime environment)\b.*", "oracle jdk"),
     (r"^(?:mozilla )?(firefox|thunderbird)\b.*", r"\1"),
+    (r"^mysql (?:documents?|documentation|examples and samples)\b.*", "mysql"),   # shipped with the server, same cycles
 ]
 
 # Sub-package -> upstream product: (regex on the lower-case package name, upstream product).
@@ -50,7 +51,8 @@ ROLLUP_RULES = [
     (r"^libgnutls.*$", "gnutls"),
 ]
 # Package release suffix -> distro that ships the package: "3.0-11.el7" is Red Hat Enterprise Linux 7.
-DISTRO_RULES = [(r"[.+~]el(\d+)", "Red Hat Enterprise Linux"), (r"\.fc(\d+)", "Fedora Linux"),
+DISTRO_RULES = [(r"[.+~]el(\d+)(?:_\d+)*\.centos", "CentOS"),       # first match wins: before the plain .el rule
+                (r"[.+~]el(\d+)", "Red Hat Enterprise Linux"), (r"\.fc(\d+)", "Fedora Linux"),
                 (r"\.amzn(\d+)", "Amazon Linux"), (r"[+~]deb(\d+)u", "Debian")]
 LANG_PREFIX = re.compile(r"^(?:python3?|ruby|golang|node|php|lua|perl)-")   # language binding named after the upstream module
 PKG_SUFFIX = re.compile(r"-(?:dev|doc|docs|data|common|dbg|dbgsym|bin|utils|tools|cli|static|headers|tests?|examples|l10n|plugins?|server|client|libs?|core|base)$")
@@ -153,7 +155,7 @@ def name_candidates(row):
         if stripped.endswith(" server"):
             add(stripped[:-7], kind)
         # version embedded in the name: "sql server 2019" -> "sql server"
-        embedded = re.match(r"^(.*?)\s+v?\d.*$", stripped)
+        embedded = re.match(r"^(.*?)\s+(?:v|cs(?=\d)|r(?=20))?\d.*$", stripped)
         if embedded:
             add(embedded.group(1), kind)
 

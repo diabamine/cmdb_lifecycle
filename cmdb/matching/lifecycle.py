@@ -25,6 +25,9 @@ def match_cycle(product, version, package=""):
     for key, release in list(cycles.items()):
         if key.endswith(".x"):
             cycles[key[:-2]] = release                    # '7.x' also answers to '7'
+        plain = re.sub(r"(?:ltsr|cu\d*)$", "", key)
+        if plain != key:
+            cycles.setdefault(plain, release)             # '2203 LTSR' also answers to '2203'
 
     if _flat(text) in cycles:
         return cycles[_flat(text)], "name"                # whole string is a cycle name ('2012 r2', '8.6')
@@ -51,12 +54,14 @@ def resolve_cycle(product, query):
 
     if how in CYCLE_PROBLEMS:
         # product "Windows Server 2016" with a build number as version: take the version from the name
-        embedded = re.search(r"\s(v?\d[\w.]*(?: r2)?)", " " + norm(query.get("product")))
+        embedded = re.search(r"\s((?:v|cs(?=\d)|r(?=20))?\d[\w.]*(?: r2)?)", " " + norm(query.get("product")))
         if embedded:
             from_name, from_name_how = match_cycle(product, embedded.group(1), "")
             if from_name:
                 release, how = from_name, "from-name:" + from_name_how
 
+    if product.get("category") == "software-versioned":
+        return release, how                               # partial version lists: never borrow another version's dates
     if how in CYCLE_PROBLEMS and len(releases) == 1:
         release, how = releases[0], "single-cycle"        # hardware model
     if how in CYCLE_PROBLEMS and product["source"] not in ("endoflife.date", "redhat") and len(releases) > 1:
