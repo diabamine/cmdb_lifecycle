@@ -55,17 +55,19 @@ The first step that decides wins. A row with a distro suffix never goes on to na
 | Step | Code |
 |---|---|
 | 1. Alias | [`find_alias`](cmdb/matching/matcher.py#L67), [`load_aliases`](cmdb/matching/matcher.py#L26) (the command line reads `aliases.csv`; the app does not pass aliases) |
-| 2. Package distro | [`package_distro`](cmdb/matching/normalize.py#L119), [`DISTRO_RULES`](cmdb/matching/normalize.py#L53) |
-| Candidate spellings (for step 3, and partly step 4) | [`name_candidates`](cmdb/matching/normalize.py#L129), [`VENDOR_RULES`](cmdb/matching/normalize.py#L29), [`ROLLUP_RULES`](cmdb/matching/normalize.py#L37) |
+| 2. Package distro | [`package_distro`](cmdb/matching/normalize.py#L121), [`DISTRO_RULES`](cmdb/matching/normalize.py#L54) |
+| Candidate spellings (for step 3, and partly step 4) | [`name_candidates`](cmdb/matching/normalize.py#L131), [`VENDOR_RULES`](cmdb/matching/normalize.py#L29), [`ROLLUP_RULES`](cmdb/matching/normalize.py#L38) |
 | 3. Exact | [`find_exact`](cmdb/matching/matcher.py#L72) |
 | 4. Fuzzy | [`find_fuzzy`](cmdb/matching/matcher.py#L99), [`fuzzy_penalty`](cmdb/matching/matcher.py#L91) |
 | Several products share a name | [`pick_product`](cmdb/matching/matcher.py#L49) |
-| Release cycle | [`resolve_cycle`](cmdb/matching/lifecycle.py#L47), [`match_cycle`](cmdb/matching/lifecycle.py#L15) |
-| Lifecycle status | [`lifecycle_status`](cmdb/matching/lifecycle.py#L68) |
+| Release cycle | [`resolve_cycle`](cmdb/matching/lifecycle.py#L50), [`match_cycle`](cmdb/matching/lifecycle.py#L15) |
+| Lifecycle status | [`lifecycle_status`](cmdb/matching/lifecycle.py#L73) |
 
 A confidence of 90 or more is accepted automatically; below that the row is flagged for review. A row can also be flagged when the product is certain but the version is not.
 
 ### Worked example: a package
+A `.el7.centos` suffix resolves to CentOS instead; a plain `.el7` resolves to Red Hat Enterprise Linux.
+
 Row: `product=zip`, `version=3.0-11.el7`
 
 1. No alias for `zip`.
@@ -103,7 +105,7 @@ Results with the committed catalog; lifecycle status and dates depend on the cat
 Code map for maintainers: `streamlit_app.py` is layout only (one function per tab); every label and sentence the user reads is in `cmdb/view.py`; reading files is `cmdb/inputs.py`; matching is `cmdb/matching/`. Tests: `tests/test_view.py` (wording, no Streamlit) and `tests/test_app_smoke.py` (the app end to end).
 
 ## Master catalog contents
-Last refreshed 2026-11-24 (`snapshot/manifest.json` has the fetch time): 21,349 release cycles, 10,221 products.
+Last refreshed 2026-11-24 (`snapshot/manifest.json` has the fetch time): 51,362 release cycles, 29,340 products (Adobe, Citrix, Wikipedia and manual rows updated 2026-12-04; other counts in the table may be older).
 
 | Source | Cycles | Notes |
 |---|---|---|
@@ -116,10 +118,14 @@ Last refreshed 2026-11-24 (`snapshot/manifest.json` has the fetch time): 21,349 
 | eosl.date | 11,111 | hardware (Apple, Brocade, Cisco, Dell EMC, HPE, IBM, Juniper, NetApp); scraped, one page per vendor |
 | Apple | 481 | status only for vintage/obsolete models |
 | Trellix | 1,195 | software versions and appliance models; read from the two CSV files behind trellix.com/support/end-of-life-products |
-| Citrix | 36 | citrix.com product lifecycle matrix (CVAD, XenApp, NetScaler, FAS, App Layering, Secure Access, uberAgent) |
+| Citrix | 308 | citrix.com product lifecycle matrix and legacy matrix (CVAD, XenApp, XenDesktop, XenServer, NetScaler, Provisioning Services, WEM, XenMobile, ...); StoreFront, Director and Licensing are our aliases of CVAD |
+| Wikipedia | 124 | MATLAB, AutoCAD, Inventor, 3ds Max, Maya: release lists only, no end-of-life dates |
+| Adobe | 354 | helpx.adobe.com support periods tables, fetched with the system `curl`; `eol` = end of core support. Desktop Creative Cloud releases (InDesign, Photoshop, ...) are not in those tables |
+| manual: Adobe | 13 | `manual/adobe.csv`: CS6 for six desktop apps (inferred from the page's Creative Suite row), undated Creative Cloud rows, Acrobat Reader 2017; transcribed from web search excerpts |
+| manual: MySQL | 23 | `manual/mysql.csv`: MySQL Cluster from Oracle's Lifetime Support Policy PDF; Connectors, Router, Utilities, Workbench, Cluster Manager, Enterprise Monitor from web search excerpts of MySQL notices |
 | NVIDIA | 25 | Jetson |
 | VMware | 6 | public KB tables only |
-| Cisco, manual | 0 | need credentials / a CSV in `manual/` |
+| Cisco | 0 | needs credentials |
 
 eol.network's terms forbid republishing its data: keep `data/standard/eolnetwork.csv` and
 `snapshot/vendor_lifecycle_eolnetwork.json` out of any public repository. Refreshing it only re-pulls vendors already
@@ -130,6 +136,7 @@ pulled (no new free-tier listing slot); new vendors need `--eol-vendors`.
 - eosl.date (`python -m cmdb.ingest --fetch --only eosldate`) is a third-party aggregate scraped from `https://eosl.date/vendor/<slug>/`; it covers Cisco, Dell, HPE and NetApp without credentials, but dates are not authoritative and the scraper depends on the page layout. Hardware without a vendor collector: Dell, HP/HPE, Sun/Oracle, Alcatel-Lucent Enterprise (Dell and HP answer scripted clients with HTTP 403; the others publish no bulk list). NVIDIA networking (Mellanox) EOL notices are PDFs and are not parsed.
 - Apple publishes only "vintage" / "obsolete" model lists, no dates: obsolete = EOL, vintage stays UNKNOWN. iPhone, iPad and Watch come from endoflife.date, with dates.
 - IBM hardware matches by machine type/model ("1747HC2") or by a marketing name derived from IBM's title ("Power S922"). Sibling models share a name (S922 = 9009-22A / 22G), so the first one is picked at confidence 93; their dates may differ. About a third of IBM rows have no end-of-support date.
+- MathWorks, Autodesk and mysql.com refused our scripted requests, so their vendor rows do not refresh by themselves: check the dates in `manual/*.csv` against the linked pages. Autodesk Revit is not covered. Products with category `software-versioned` (these, Adobe and Citrix) give `VERSION_UNKNOWN` for a version that is not listed. Citrix rows lack CVAD 1912 LTSR and XenApp 6.x.
 - The VMware matrix is behind a login: only public KB tables are collected.
 - Scrapers (Microsoft, Juniper) depend on page layouts and each site's terms.
 - Accuracy figures come from a synthetic generator; the public inventory has no answer key.
