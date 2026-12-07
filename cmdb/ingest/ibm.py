@@ -57,5 +57,17 @@ def parse_rows(rows: list[dict]) -> list[dict]:
     return out
 
 
+# IBM lists ClearCase under several names ("Rational ClearCase" up to 8.0, "IBM Rational ClearCase" 9.x, "IBM DevOps Code
+# ClearCase" 11.x): one product, so a version finds its own cycle. The old names stay as aliases.
+CLEARCASE = re.compile(r"^(?:IBM )?(?:Rational |DevOps Code )ClearCase( MultiSite)?$")
+
+
 def standardize(raw_dir: Path) -> list[dict]:
-    return vendor_rows(feed_records(raw_dir, VENDOR), source=VENDOR)
+    records = feed_records(raw_dir, VENDOR)
+    for record in records:
+        found = CLEARCASE.match(record["product"])
+        if found:
+            suffix = found.group(1) or ""
+            record["label_alias"] = [*record["label_alias"], record["product"], "ClearCase" + suffix]
+            record["product"] = "IBM ClearCase" + suffix
+    return vendor_rows(records, source=VENDOR)
