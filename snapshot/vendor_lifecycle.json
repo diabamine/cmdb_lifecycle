@@ -303980,5 +303980,678 @@
 "category": "software",
 "source": "ibm.com/support/pages/product-lifecycle-list",
 "url": "https://www.ibm.com/support/pages/product-lifecycle-list"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop",
+"label_alias": [
+"Photoshop",
+"Adobe Photoshop CC",
+"Photoshop CC"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop",
+"label_alias": [
+"Photoshop",
+"Adobe Photoshop CC",
+"Photoshop CC"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Illustrator",
+"label_alias": [
+"Illustrator",
+"Adobe Illustrator CC",
+"Illustrator CC"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Illustrator",
+"label_alias": [
+"Illustrator",
+"Adobe Illustrator CC",
+"Illustrator CC"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign",
+"label_alias": [
+"InDesign",
+"Adobe InDesign CC",
+"InDesign CC"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign",
+"label_alias": [
+"InDesign",
+"Adobe InDesign CC",
+"InDesign CC"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InCopy",
+"label_alias": [
+"InCopy",
+"Adobe InCopy CC",
+"InCopy CC"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InCopy",
+"label_alias": [
+"InCopy",
+"Adobe InCopy CC",
+"InCopy CC"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Pro",
+"label_alias": [
+"Premiere Pro",
+"Adobe Premiere Pro CC",
+"Premiere Pro CC",
+"Premiere",
+"Adobe Premiere"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Pro",
+"label_alias": [
+"Premiere Pro",
+"Adobe Premiere Pro CC",
+"Premiere Pro CC",
+"Premiere",
+"Adobe Premiere"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe After Effects",
+"label_alias": [
+"After Effects",
+"Adobe After Effects CC",
+"After Effects CC"
+],
+"cycle": "CS6",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe After Effects",
+"label_alias": [
+"After Effects",
+"Adobe After Effects CC",
+"After Effects CC"
+],
+"cycle": "CC (subscription)",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Adobe Reader",
+"Adobe Acrobat Reader DC"
+],
+"cycle": "2017",
+"release_date": "2017-06-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-06-06",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:adobe.csv",
+"url": "https://helpx.adobe.com/my_en/acrobat/kb/end-of-support-acrobat-2017-reader-2017.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Connector/ODBC",
+"label_alias": [
+"MySQL ODBC Driver",
+"MySQL ODBC",
+"Connector/ODBC"
+],
+"cycle": "5.3",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-05-20",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.mysql.com/support/eol-notice.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Connector/ODBC",
+"label_alias": [
+"MySQL ODBC Driver",
+"MySQL ODBC",
+"Connector/ODBC"
+],
+"cycle": "8.0",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://downloads.mysql.com/docs/connector-odbc-relnotes-en.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Connector/J",
+"label_alias": [
+"Connector/J"
+],
+"cycle": "5.1",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-02-09",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://dev.mysql.com/blog-archive/support-eol-for-mysql-connector-j-5-1/"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Connector/NET",
+"label_alias": [
+"MySQL Connector Net",
+"Connector/NET"
+],
+"cycle": "6.x",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-01-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.mysql.com/support/eol-notice.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Router",
+"label_alias": [],
+"cycle": "2.x",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-11-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.mysql.com/support/eol-notice.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Utilities",
+"label_alias": [],
+"cycle": "1.x",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-05-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.mysql.com/support/eol-notice.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Workbench",
+"label_alias": [
+"MySQL Workbench CE"
+],
+"cycle": "6.3",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "obsolete",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://dev.mysql.com/doc/relnotes/mysql-installer/en/news-1.6.11.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Workbench",
+"label_alias": [
+"MySQL Workbench CE"
+],
+"cycle": "8.0",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-09-10",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://downloads.mysql.com/docs/workbench-relnotes-en.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Workbench",
+"label_alias": [
+"MySQL Workbench CE"
+],
+"cycle": "26.7",
+"release_date": "2026-09-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://downloads.mysql.com/docs/workbench-relnotes-en.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster Manager",
+"label_alias": [],
+"cycle": "8.0",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-04-21",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://dev.mysql.com/doc/mysql-cluster-manager/8.0/en/mcm-eol.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster Manager",
+"label_alias": [],
+"cycle": "8.4",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-04-21",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://dev.mysql.com/doc/mysql-cluster-manager/8.4/en/mcm-eol.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Enterprise Monitor",
+"label_alias": [],
+"cycle": "8.0",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-01-01",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://dev.mysql.com/doc/mysql-monitor/en/mem-eol.html"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "6.0",
+"release_date": "2007-08-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-03-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.0",
+"release_date": "2009-04-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-04-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.1",
+"release_date": "2010-04-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-04-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.2",
+"release_date": "2012-02-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-02-28",
+"end_security_support": "",
+"end_extended": "2020-02-29",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.3",
+"release_date": "2013-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-06-30",
+"end_security_support": "",
+"end_extended": "2021-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.4",
+"release_date": "2015-02-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-02-29",
+"end_security_support": "",
+"end_extended": "2023-02-28",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.5",
+"release_date": "2016-10-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-10-31",
+"end_security_support": "",
+"end_extended": "2024-10-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "7.6",
+"release_date": "2018-05-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-05-31",
+"end_security_support": "",
+"end_extended": "2026-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "8.0",
+"release_date": "2020-01-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-01-31",
+"end_security_support": "",
+"end_extended": "2028-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "8.4",
+"release_date": "2024-04-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2029-04-30",
+"end_security_support": "",
+"end_extended": "2032-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
+},
+{
+"vendor": "oracle",
+"product": "MySQL Cluster",
+"label_alias": [
+"MySQL NDB Cluster"
+],
+"cycle": "9.7",
+"release_date": "2026-04-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2031-04-30",
+"end_security_support": "",
+"end_extended": "2034-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "manual:mysql.csv",
+"url": "https://www.oracle.com/us/support/library/lifetime-support-technology-069183.pdf"
 }
 ]
