@@ -8,6 +8,9 @@ Both are read into rows keyed by header text, then mapped by header name (EOL, E
   snapshot/vendor_lifecycle_citrix.json   vendor-feed records, the input of standardize()
   python -m cmdb.ingest --fetch --only citrix
 
+The legacy matrix (/support/product-lifecycle/legacy-product-matrix.html) holds releases already past end of life; its
+fragments are listed in LEGACY_FRAGMENTS.
+
 A fragment that fails or parses to nothing keeps its previous records; the others are still merged.
 Citrix dates: EOM = end of maintenance, EOL = end of life (end of support), EOES = end of extended support.
 """
@@ -25,6 +28,7 @@ SOURCE = "citrix"
 VENDOR = "citrix"
 FEED_FILE = "vendor_lifecycle_citrix.json"
 PAUSE_SECONDS = 1
+LEGACY_URL = f"{BASE}/support/product-lifecycle/legacy-product-matrix.html"
 
 # fragment name (lowercase: the paths are case-sensitive) -> product-line label used when a row has no product name
 FRAGMENTS = [
@@ -32,9 +36,21 @@ FRAGMENTS = [
     "citrix-uberagent", "a/federated-authentication-service", "netscaler-adc-formerly-citrix-adc", "a/netscaler-console",
 ]
 
+# Legacy fragments with dated releases (service and licence-programme tables are left out).
+LEGACY_FRAGMENTS = [f"a/{name}" for name in (
+    "citrix-virtual-apps-and-desktops", "xendesktop", "xenapp-fundamentals", "presentation-server", "metaframe-access-suite",
+    "provisioning-services", "workspace-environment-management", "federated-authentication-service0", "citrix-app-layering",
+    "netscaler-adc", "netscaler-gateway", "citrix-gateway", "netscaler-console", "netscaler-insight-center",
+    "netscaler-control-center", "netscaler-appfirewall", "application-firewall", "application-gateway", "secure-gateway",
+    "xenserver", "xensource-xenserver", "citrix-hypervisor", "xenmobile", "xenclient", "vdi-in-a-box", "edgesight",
+    "password-manager", "citrix-sd-wan", "wanscaler", "branch-repeater", "command-center", "citrix-command-center",
+    "access-essentials", "sharefile", "unidesk", "desktopplayer")]
+# fragment -> product for rows whose product cell is empty and has no row above it
+DEFAULT_PRODUCT = {"a/citrix-gateway": "NetScaler ADC and Gateway Firmware"}
+
 ROLES = {
-    "product": ("product/component name", "component name", "product"),
-    "version": ("version/model", "version", "fas version"),
+    "product": ("product/component name", "product / component name", "product/ component name", "component name", "product"),
+    "version": ("version/model", "version / model", "version/mode", "version", "fas version"),
     "release": ("release date", "ga date"),
     "end_sale": ("eos", "nsc"),
     "end_support": ("eom", "eom date"),
@@ -142,13 +158,18 @@ def read_fragment(page: str) -> list[dict]:
 def parse_fragment(page: str, name: str) -> list[dict]:
     """HTML of one fragment -> vendor-feed records."""
     url = f"{BASE}/fragments/table-fragments/{name}"
+    legacy = name in LEGACY_FRAGMENTS
     records = []
+    above = DEFAULT_PRODUCT.get(name, "")
     for row in read_fragment(page):
         def pick(role):
             return next((row[h] for h in ROLES[role] if parse_date(row.get(h, "")) or role in ("product", "version")
                          and row.get(h)), "")
 
-        product, version = pick("product").rstrip("* ").strip(), pick("version")
+        product = re.sub(r"[®™†]", "", pick("product")).rstrip("* ").strip()
+        version = re.sub(r"\s*CTX\d+", "", pick("version")).strip()          # "5.xCTX126472": a support article id
+        if legacy:                                                          # a merged product cell is empty below the first
+            product = above = product or (above if version else "")
         if not product or not (version or product):
             continue
         language = row.get("language", "")
@@ -159,11 +180,15 @@ def parse_fragment(page: str, name: str) -> list[dict]:
         dates = dict(release=parse_date(pick("release")) or (parse_date(launched.group(1)) if launched else ""), end_sale=parse_date(pick("end_sale")),
                      end_full=parse_date(pick("end_support")), eol=parse_date(pick("eol")),
                      end_extended=parse_date(pick("extended")))
-        if not any(dates.values()):
+        past = any(row.get(h, "").lower().startswith("past eol") for h in ROLES["eol"])
+        if legacy:
+            dates["end_sale"] = parse_date(row.get("eos", ""))              # NSC is the announcement date, not end of sale
+        if not any(dates.values()) and not past:
             continue
-        if language and language.upper() != "EN":
+        if language and not {"EN", "ALL"} & set(re.split(r"[^A-Z]+", language.upper())):
             continue                    # NetScaler lists one row per language build with the same dates
-        records.append(rec(VENDOR, product, cycle, SOURCE, MATRIX_URL, category="software",
+        records.append(rec(VENDOR, product, cycle, SOURCE, LEGACY_URL if legacy else MATRIX_URL, category="software",
+                           status="obsolete" if past else "",
                            aliases=[f"Citrix {product}"] if not product.lower().startswith("citrix") else [],
                            release=dates["release"], end_sale=dates["end_sale"], end_full=dates["end_full"],
                            eol=dates["eol"], end_extended=dates["end_extended"]))
@@ -175,7 +200,7 @@ def fetch(raw_dir: Path) -> None:
     """Fetch every fragment into the feed file. Raises CollectorError if any fragment failed."""
     path = raw_dir / FEED_FILE
     records, failed = [], []
-    for n, name in enumerate(FRAGMENTS):
+    for n, name in enumerate(FRAGMENTS + LEGACY_FRAGMENTS):
         if n:
             time.sleep(PAUSE_SECONDS)
         try:
@@ -198,5 +223,24 @@ def fetch(raw_dir: Path) -> None:
         raise CollectorError(f"citrix: failed fragments: {', '.join(failed)}")
 
 
+# Names a CMDB uses that the matrix does not list: components of a suite, services, former product names.
+# Not official: they are our reading of which matrix product's dates apply.
+ALIASES = {
+    "Citrix Virtual Apps and Desktops": [          # components and Delivery Controller services follow the suite's lifecycle
+        "Studio", "Trust Service", "Orchestration Service", "Monitor Service", "Machine Creation", "Profile Management",
+        "Configuration Synchronizer", "HDX Monitor", "StoreFront Service", "StoreFront Privilege", "Licensing",
+        "StoreFront", "Citrix StoreFront", "Director", "Citrix Director", "Citrix Licensing", "Citrix License Server"],
+    "NetScaler ADC and Gateway Firmware": ["ADC", "Citrix ADC", "NetScaler ADC", "Citrix Gateway", "NetScaler Gateway"],
+}
+
+
 def standardize(raw_dir: Path) -> list[dict]:
-    return vendor_rows(read_json_list(raw_dir / FEED_FILE), source=SOURCE)
+    records = read_json_list(raw_dir / FEED_FILE)
+    # "XenApp & XenDesktop" 7.x is one release under both names; the separate products only list the older versions
+    combined = [r for r in records if r["product"] == "XenApp & XenDesktop"]
+    for name in ("XenDesktop", "XenApp"):
+        records += [{**r, "product": name, "label_alias": [f"Citrix {name}"]} for r in combined]
+    for record in records:
+        record["category"] = "software-versioned"       # an unlisted version (CVAD 1912) must not get a newer one's dates
+        record["label_alias"] = [*record.get("label_alias", []), *ALIASES.get(record["product"], [])]
+    return vendor_rows(records, source=SOURCE)

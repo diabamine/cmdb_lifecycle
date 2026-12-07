@@ -287,3 +287,15 @@ def test_sunoracle_rows(tmp_path):
     rows = sunoracle.standardize(tmp_path)
     assert rows[0]["vendor"] == "oracle" and rows[0]["source"] == "parkplace" and rows[0]["eol"] == "2005-12-30"
     assert "Sun Microsystems Ultra10 Workstation" in rows[0]["aliases"].split("|")
+
+
+def test_citrix_legacy_fragment_fills_merged_cells_and_keeps_past_eol():
+    page = ('<main><div class="table">'
+            '<div><div><strong>Product/Component Name</strong></div><div><strong>Version / Model</strong></div>'
+            '<div><strong>Language</strong></div><div><strong>NSC</strong></div><div><strong>EOL</strong></div></div>'
+            '<div><div>XenServer\u00ae</div><div>7.0CTX123</div><div>EN, JA</div><div>01-May-17</div><div>01-May-18</div></div>'
+            '<div><div></div><div>6.5</div><div>All</div><div>N/A</div><div>Past EOL</div></div>'
+            '</div></main>')
+    first, second = citrix.parse_fragment(page, "a/xenserver")
+    assert (first["product"], first["cycle"], first["eol"], first["end_sale"]) == ("XenServer", "7.0", "2018-05-01", "")
+    assert (second["product"], second["cycle"], second["status"]) == ("XenServer", "6.5", "obsolete")
