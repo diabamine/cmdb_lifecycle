@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from cmdb.ingest import apple, citrix, sunoracle, trellix, eolnetwork, eosldate, eoslai, endoflife, ibm, manual, microsoft, redhat
+from cmdb.ingest import adobe, wikipedia, apple, citrix, sunoracle, trellix, eolnetwork, eosldate, eoslai, endoflife, ibm, manual, microsoft, redhat
 from cmdb.ingest.__main__ import main
 from cmdb.ingest.common import CollectorError, iso, month_end, rec, vendor_rows
 from cmdb.schema import STANDARD_COLUMNS
@@ -299,3 +299,33 @@ def test_citrix_legacy_fragment_fills_merged_cells_and_keeps_past_eol():
     first, second = citrix.parse_fragment(page, "a/xenserver")
     assert (first["product"], first["cycle"], first["eol"], first["end_sale"]) == ("XenServer", "7.0", "2018-05-01", "")
     assert (second["product"], second["cycle"], second["status"]) == ("XenServer", "6.5", "obsolete")
+
+
+def test_wikipedia_release_table_has_no_eol():
+    page = ('<table><tr><th>Release name</th><th>Version</th><th>Date of release</th></tr>'
+            '<tr><td>2022 [ 3 ]</td><td>24.1</td><td>March 23, 2021</td></tr><tr><td>note</td></tr></table>')
+    (record,) = wikipedia.parse_page(page, "AutoCAD_version_history")
+    assert (record["product"], record["cycle"], record["release_date"], record["eol"]) == ("AutoCAD", "2022", "2021-03-23", "")
+
+
+def test_adobe_support_table_fills_merged_product_cell():
+    page = """<table><tr><th>Product</th><th>Version</th><th>General Availability</th>
+    <th>End of Core Support</th><th>End of Extended Support</th></tr>
+    <tr><td>InDesign Server</td><td>CS5</td><td>4/30/2010</td><td>4/12/2015</td><td>4/12/2017</td></tr>
+    <tr><td>CS5.5</td><td>5/3/2011</td><td>5/31/2016</td><td>5/31/2018</td></tr></table>"""
+    records, skipped = adobe.parse_page(page)
+    assert not skipped
+    assert [(r["product"], r["cycle"], r["eol"], r["end_extended"]) for r in records] == [
+        ("Adobe InDesign Server", "CS5", "2015-04-12", "2017-04-12"),
+        ("Adobe InDesign Server", "CS5.5", "2016-05-31", "2018-05-31")]
+
+
+def test_adobe_names_and_dates_are_normalized():
+    assert adobe.split_name("Acrobat XI Pro", "11") == ("Adobe Acrobat Pro", "11")
+    assert adobe.split_name("Acrobat Pro 2020", "2020") == ("Adobe Acrobat Pro", "2020")
+    assert adobe.split_name("Connect 12.x", "") == ("Adobe Connect", "12.x")
+    assert adobe.split_name("FrameMaker", "2019 release") == ("Adobe FrameMaker", "2019")
+    assert adobe.page_date("6/1/2025 (extended until 11/30/2025)") == "2025-11-30"
+    assert adobe.page_date("30/05/2020") == "2020-05-30"
+    assert adobe.page_date("02/2019") == "2019-02-28"
+    assert adobe.page_date("N/A") == ""

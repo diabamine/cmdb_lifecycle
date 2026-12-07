@@ -1,0 +1,6412 @@
+[
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Capture Designer",
+"label_alias": [
+"Accelio Capture Designer"
+],
+"cycle": "4",
+"release_date": "2002-06-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-06-30",
+"end_security_support": "",
+"end_extended": "2009-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Capture Enterprise Server",
+"label_alias": [
+"Accelio Capture Enterprise Server"
+],
+"cycle": "3",
+"release_date": "2002-04-02",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-06-30",
+"end_security_support": "",
+"end_extended": "2009-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Integrate Suite",
+"label_alias": [
+"Accelio Integrate Suite"
+],
+"cycle": "6",
+"release_date": "2002-08-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-09-30",
+"end_security_support": "",
+"end_extended": "2009-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Present Central / Central Workstation Edition / Central Pro Server / OS400",
+"label_alias": [
+"Accelio Present Central / Central Workstation Edition / Central Pro Server / OS400"
+],
+"cycle": "5.4",
+"release_date": "2002-01-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Present Output Designer",
+"label_alias": [
+"Accelio Present Output Designer"
+],
+"cycle": "5.4",
+"release_date": "2001-07-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Accelio Present Output Pak for mySAP.com",
+"label_alias": [
+"Accelio Present Output Pak for mySAP.com"
+],
+"cycle": "5.4",
+"release_date": "2002-01-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Access Core",
+"label_alias": [
+"Access Core"
+],
+"cycle": "4",
+"release_date": "2012-06-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-06-21",
+"end_security_support": "",
+"end_extended": "2019-06-21",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Access Professional",
+"label_alias": [
+"Access Professional"
+],
+"cycle": "4",
+"release_date": "2012-06-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-06-21",
+"end_security_support": "",
+"end_extended": "2019-06-21",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat & Review Comment Connector",
+"label_alias": [
+"Acrobat & Review Comment Connector"
+],
+"cycle": "1",
+"release_date": "2003-06-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-09-30",
+"end_security_support": "",
+"end_extended": "2010-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat & Review Comment Connector",
+"label_alias": [
+"Acrobat & Review Comment Connector"
+],
+"cycle": "1.1",
+"release_date": "2004-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-09-30",
+"end_security_support": "",
+"end_extended": "2010-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat 3D",
+"label_alias": [
+"Acrobat 3D"
+],
+"cycle": "8.x",
+"release_date": "2006-11-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-11-03",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Elements",
+"label_alias": [
+"Acrobat Elements"
+],
+"cycle": "7.x",
+"release_date": "2005-04-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-04-06",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Elements Server",
+"label_alias": [
+"Acrobat Elements Server"
+],
+"cycle": "6",
+"release_date": "2003-11-20",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Elements Server",
+"label_alias": [
+"Acrobat Elements Server"
+],
+"cycle": "6.0.1",
+"release_date": "2004-06-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "9.x",
+"release_date": "2008-06-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-06-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "2024",
+"release_date": "2024-07-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2029-07-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "2020",
+"release_date": "2020-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-11-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "2017",
+"release_date": "2017-06-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-06-06",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "2015",
+"release_date": "2015-04-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-07-07",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro Extended",
+"label_alias": [
+"Acrobat Pro Extended"
+],
+"cycle": "9.x",
+"release_date": "2008-06-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-06-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "7.x",
+"release_date": "2004-12-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-12-28",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "8.x",
+"release_date": "2006-11-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-11-03",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "2020",
+"release_date": "2020-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-11-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "2015",
+"release_date": "2015-04-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-07-07",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "7.x",
+"release_date": "2004-12-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-12-28",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "8.x",
+"release_date": "2006-11-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-11-03",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "9.x",
+"release_date": "2008-06-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-06-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "2020",
+"release_date": "2020-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-11-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "2017",
+"release_date": "2017-06-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-06-06",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "2015",
+"release_date": "2015-04-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-07-07",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "10",
+"release_date": "2010-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "10",
+"release_date": "2010-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Suite",
+"label_alias": [
+"Acrobat Suite"
+],
+"cycle": "10",
+"release_date": "2010-11-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-23",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Pro",
+"label_alias": [
+"Acrobat Pro",
+"Acrobat",
+"Adobe Acrobat"
+],
+"cycle": "11",
+"release_date": "2012-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Standard",
+"label_alias": [
+"Acrobat Standard"
+],
+"cycle": "11",
+"release_date": "2012-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Data Services for Java EE",
+"label_alias": [
+"ADEP Data Services for Java EE"
+],
+"cycle": "4.6.x",
+"release_date": "2011-11-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Extension Production Print",
+"label_alias": [
+"ADEP Extension Production Print"
+],
+"cycle": "10.x.x",
+"release_date": "2011-11-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP PDFg Capability Please see Knowledge Base article for PDF Generator Component",
+"label_alias": [
+"ADEP PDFg Capability Please see Knowledge Base article for PDF Generator Component"
+],
+"cycle": "All",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Solution - Customer Communications",
+"label_alias": [
+"ADEP Solution - Customer Communications"
+],
+"cycle": "10.x.x",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Solution - Integrated Content Review",
+"label_alias": [
+"ADEP Solution - Integrated Content Review"
+],
+"cycle": "10.x.x",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Solution - Web Experience Management",
+"label_alias": [
+"ADEP Solution - Web Experience Management"
+],
+"cycle": "10.x.x",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ADEP Solution - Content Repository Connector (CNCR) for the AEP release",
+"label_alias": [
+"ADEP Solution - Content Repository Connector (CNCR) for the AEP release"
+],
+"cycle": "10.x.x",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Aero (Desktop and Mobile)",
+"label_alias": [
+"Aero (Desktop and Mobile)"
+],
+"cycle": "Apple Store: iOS App v2.24.6 Desktop (Beta): v0.24.6 Google Play: v0.24.6",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-08-07",
+"end_security_support": "",
+"end_extended": "2025-12-03",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Advanced Form Client",
+"label_alias": [
+"Advanced Form Client"
+],
+"cycle": "4",
+"release_date": "2002-06-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-06-30",
+"end_security_support": "",
+"end_extended": "2009-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Advanced Form Client",
+"label_alias": [
+"Advanced Form Client"
+],
+"cycle": "5",
+"release_date": "2003-01-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM",
+"label_alias": [
+"AEM"
+],
+"cycle": "AEM 5.6",
+"release_date": "2013-02-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-02-08",
+"end_security_support": "",
+"end_extended": "2018-02-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM  AEM 6.0 is supported until 3/31/2018 (core) and 3/31/2020 (extended) when used in conjunction with AEM Forms 6.0.",
+"label_alias": [
+"AEM  AEM 6.0 is supported until 3/31/2018 (core) and 3/31/2020 (extended) when used in conjunction with AEM Forms 6.0."
+],
+"cycle": "AEM 6.0",
+"release_date": "2014-05-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM Forms",
+"label_alias": [
+"AEM Forms"
+],
+"cycle": "AEM 6.0",
+"release_date": "2014-05-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.1",
+"release_date": "2015-05-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-05-31",
+"end_security_support": "",
+"end_extended": "2020-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.2",
+"release_date": "2016-04-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-04-30",
+"end_security_support": "",
+"end_extended": "2021-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.3",
+"release_date": "2017-04-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-04-30",
+"end_security_support": "",
+"end_extended": "2022-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.4",
+"release_date": "2018-04-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-04-30",
+"end_security_support": "",
+"end_extended": "2023-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.5",
+"release_date": "2019-04-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2027-02-28",
+"end_security_support": "",
+"end_extended": "2028-02-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM: All capabilities",
+"label_alias": [
+"AEM: All capabilities"
+],
+"cycle": "AEM 6.5 LTS",
+"release_date": "2025-02-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM customer communications Add-on powered by LiveCycle",
+"label_alias": [
+"AEM customer communications Add-on powered by LiveCycle"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM document security Add-on, powered by LiveCycle",
+"label_alias": [
+"AEM document security Add-on, powered by LiveCycle"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe AEM document services Add-on, powered by LiveCycle",
+"label_alias": [
+"AEM document services Add-on, powered by LiveCycle"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Experience Manager Guides",
+"label_alias": [
+"Experience Manager Guides"
+],
+"cycle": "4.1",
+"release_date": "2022-07-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-06-30",
+"end_security_support": "",
+"end_extended": "2027-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Experience Manager Guides",
+"label_alias": [
+"Experience Manager Guides"
+],
+"cycle": "4.2",
+"release_date": "2023-02-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-02-21",
+"end_security_support": "",
+"end_extended": "2028-02-21",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Experience Manager Guides",
+"label_alias": [
+"Experience Manager Guides"
+],
+"cycle": "4.3",
+"release_date": "2023-07-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-07-25",
+"end_security_support": "",
+"end_extended": "2028-07-25",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Experience Manager Guides",
+"label_alias": [
+"Experience Manager Guides"
+],
+"cycle": "4.4",
+"release_date": "2024-01-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2027-01-28",
+"end_security_support": "",
+"end_extended": "2029-01-27",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Barcoded Paper Forms Solution",
+"label_alias": [
+"Barcoded Paper Forms Solution"
+],
+"cycle": "6",
+"release_date": "2004-07-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-09-30",
+"end_security_support": "",
+"end_extended": "2011-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Campaign",
+"label_alias": [
+"Campaign"
+],
+"cycle": "6.1",
+"release_date": "2013-03-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-03-29",
+"end_security_support": "",
+"end_extended": "2022-03-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Campaign / Neolane",
+"label_alias": [
+"Campaign / Neolane"
+],
+"cycle": "6.0",
+"release_date": "2011-10-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-10-10",
+"end_security_support": "",
+"end_extended": "2018-10-10",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Campaign / Neolane",
+"label_alias": [
+"Campaign / Neolane"
+],
+"cycle": "5.11",
+"release_date": "2009-09-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-09-24",
+"end_security_support": "",
+"end_extended": "2016-09-24",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Campaign Classic",
+"label_alias": [
+"Campaign Classic"
+],
+"cycle": "7",
+"release_date": "2017-03-31",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2030-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Captivate",
+"label_alias": [
+"Captivate",
+"Captivate Classic",
+"Adobe Captivate Classic"
+],
+"cycle": "2019",
+"release_date": "2019-06-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-06-12",
+"end_security_support": "",
+"end_extended": "2025-06-12",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Captivate",
+"label_alias": [
+"Captivate",
+"Captivate Classic",
+"Adobe Captivate Classic"
+],
+"cycle": "2017",
+"release_date": "2017-04-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-04-13",
+"end_security_support": "",
+"end_extended": "2023-04-13",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Captivate",
+"label_alias": [
+"Captivate",
+"Captivate Classic",
+"Adobe Captivate Classic"
+],
+"cycle": "9",
+"release_date": "2015-08-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-08-20",
+"end_security_support": "",
+"end_extended": "2022-08-20",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Central / Central Workstation Edition / Central Pro Output Server / OS400",
+"label_alias": [
+"Central / Central Workstation Edition / Central Pro Output Server / OS400"
+],
+"cycle": "5.5",
+"release_date": "2002-12-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "9.x",
+"release_date": "2009-10-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "10.x",
+"release_date": "2012-05-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-16",
+"end_security_support": "",
+"end_extended": "2019-05-16",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "11.x",
+"release_date": "2014-04-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-04-30",
+"end_security_support": "",
+"end_extended": "2021-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "2016",
+"release_date": "2016-02-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-02-17",
+"end_security_support": "",
+"end_extended": "2022-02-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "2018",
+"release_date": "2018-07-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-07-13",
+"end_security_support": "",
+"end_extended": "2024-07-13",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "2021",
+"release_date": "2020-11-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-11-10",
+"end_security_support": "",
+"end_extended": "2026-11-10",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "2023",
+"release_date": "2023-05-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2028-05-16",
+"end_security_support": "",
+"end_extended": "2029-05-16",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion",
+"label_alias": [
+"ColdFusion"
+],
+"cycle": "2025",
+"release_date": "2025-02-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2030-02-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion Builder",
+"label_alias": [
+"ColdFusion Builder"
+],
+"cycle": "1",
+"release_date": "2010-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-03-31",
+"end_security_support": "",
+"end_extended": "2017-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion Builder",
+"label_alias": [
+"ColdFusion Builder"
+],
+"cycle": "2.x",
+"release_date": "2011-05-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-05-31",
+"end_security_support": "",
+"end_extended": "2018-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion Builder",
+"label_alias": [
+"ColdFusion Builder"
+],
+"cycle": "3.x",
+"release_date": "2014-04-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-04-30",
+"end_security_support": "",
+"end_extended": "2021-04-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion Builder",
+"label_alias": [
+"ColdFusion Builder"
+],
+"cycle": "2016",
+"release_date": "2016-02-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-02-17",
+"end_security_support": "",
+"end_extended": "2022-02-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe ColdFusion Builder",
+"label_alias": [
+"ColdFusion Builder"
+],
+"cycle": "2018",
+"release_date": "2018-07-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-07-13",
+"end_security_support": "",
+"end_extended": "2024-07-13",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Comp",
+"label_alias": [
+"Comp"
+],
+"cycle": "All",
+"release_date": "2019-03-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-02-15",
+"end_security_support": "",
+"end_extended": "2022-04-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Connect",
+"label_alias": [
+"Connect"
+],
+"cycle": "10.8",
+"release_date": "2020-06-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-06-08",
+"end_security_support": "",
+"end_extended": "2025-06-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Connect",
+"label_alias": [
+"Connect"
+],
+"cycle": "11.x",
+"release_date": "2020-09-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-09-17",
+"end_security_support": "",
+"end_extended": "2025-09-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Connect",
+"label_alias": [
+"Connect"
+],
+"cycle": "12.x",
+"release_date": "2022-09-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-09-15",
+"end_security_support": "",
+"end_extended": "2027-09-15",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Contribute",
+"label_alias": [
+"Contribute"
+],
+"cycle": "6.5",
+"release_date": "2005-12-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-02-01",
+"end_security_support": "",
+"end_extended": "2018-08-01",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe CQ",
+"label_alias": [
+"CQ"
+],
+"cycle": "CQ 5.4",
+"release_date": "2011-02-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-02-22",
+"end_security_support": "",
+"end_extended": "2016-02-22",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe CQ",
+"label_alias": [
+"CQ"
+],
+"cycle": "CQ 5.5",
+"release_date": "2012-02-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-02-25",
+"end_security_support": "",
+"end_extended": "2017-02-25",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Creative Suite apps and suites",
+"label_alias": [
+"Creative Suite apps and suites"
+],
+"cycle": "All",
+"release_date": "2012-05-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-05-31",
+"end_security_support": "",
+"end_extended": "2019-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Designer",
+"label_alias": [
+"Designer"
+],
+"cycle": "6",
+"release_date": "2004-06-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-06-30",
+"end_security_support": "",
+"end_extended": "2011-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Digital Enterprise Platform (ADEP) - LC ES2 dates apply for Content Services",
+"label_alias": [
+"Digital Enterprise Platform (ADEP) - LC ES2 dates apply for Content Services"
+],
+"cycle": "10.x.x",
+"release_date": "2011-08-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Digital Publishing Suite",
+"label_alias": [
+"Digital Publishing Suite"
+],
+"cycle": "All",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-08-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Director",
+"label_alias": [
+"Director"
+],
+"cycle": "12",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-10-08",
+"end_security_support": "",
+"end_extended": "2022-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Distiller Server",
+"label_alias": [
+"Distiller Server"
+],
+"cycle": "8",
+"release_date": "2007-11-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-05-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Document Security Server (all platforms)",
+"label_alias": [
+"Document Security Server (all platforms)"
+],
+"cycle": "6",
+"release_date": "2004-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-06-30",
+"end_security_support": "",
+"end_extended": "2011-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Document Server",
+"label_alias": [
+"Document Server"
+],
+"cycle": "5",
+"release_date": "2002-11-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-12-31",
+"end_security_support": "",
+"end_extended": "2009-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Document Server",
+"label_alias": [
+"Document Server"
+],
+"cycle": "6",
+"release_date": "2003-12-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Document Server for Reader Extensions",
+"label_alias": [
+"Document Server for Reader Extensions"
+],
+"cycle": "5",
+"release_date": "2002-11-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-12-31",
+"end_security_support": "",
+"end_extended": "2009-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Document Server for Reader Extensions",
+"label_alias": [
+"Document Server for Reader Extensions"
+],
+"cycle": "6",
+"release_date": "2003-12-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Drive CC",
+"label_alias": [
+"Drive CC"
+],
+"cycle": "5.x",
+"release_date": "2013-08-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-11-02",
+"end_security_support": "",
+"end_extended": "2017-12-11",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe eLearning Suite",
+"label_alias": [
+"eLearning Suite"
+],
+"cycle": "6.x",
+"release_date": "2015-11-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-12-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Encore",
+"label_alias": [
+"Encore"
+],
+"cycle": "CS6",
+"release_date": "2003-04-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-05-12",
+"end_security_support": "",
+"end_extended": "2016-05-12",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Fireworks",
+"label_alias": [
+"Fireworks"
+],
+"cycle": "12",
+"release_date": "2007-03-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-05-07",
+"end_security_support": "",
+"end_extended": "2015-05-07",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Access",
+"label_alias": [
+"Flash Access"
+],
+"cycle": "2",
+"release_date": "2010-05-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-06-30",
+"end_security_support": "",
+"end_extended": "2017-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Access",
+"label_alias": [
+"Flash Access"
+],
+"cycle": "3",
+"release_date": "2011-09-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-30",
+"end_security_support": "",
+"end_extended": "2018-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Builder",
+"label_alias": [
+"Flash Builder"
+],
+"cycle": "4",
+"release_date": "2010-03-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-03-31",
+"end_security_support": "",
+"end_extended": "2017-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Builder",
+"label_alias": [
+"Flash Builder"
+],
+"cycle": "4.5",
+"release_date": "2011-05-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-05-31",
+"end_security_support": "",
+"end_extended": "2018-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Builder",
+"label_alias": [
+"Flash Builder"
+],
+"cycle": "4.7",
+"release_date": "2012-12-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-12-31",
+"end_security_support": "",
+"end_extended": "2019-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Enterprise Server",
+"label_alias": [
+"Flash Media Enterprise Server"
+],
+"cycle": "4",
+"release_date": "2010-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-09-08",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Enterprise Server",
+"label_alias": [
+"Flash Media Enterprise Server"
+],
+"cycle": "4.5",
+"release_date": "2011-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-09-08",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Interactive Server",
+"label_alias": [
+"Flash Media Interactive Server"
+],
+"cycle": "3.5",
+"release_date": "2009-01-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-04-02",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Live Encoder",
+"label_alias": [
+"Flash Media Live Encoder"
+],
+"cycle": "3.2",
+"release_date": "2016-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-09-01",
+"end_security_support": "",
+"end_extended": "2016-09-01",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Rights Management Server",
+"label_alias": [
+"Flash Media Rights Management Server"
+],
+"cycle": "1",
+"release_date": "2008-03-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-04-02",
+"end_security_support": "",
+"end_extended": "2013-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Media Streaming Server",
+"label_alias": [
+"Flash Media Streaming Server"
+],
+"cycle": "3.5",
+"release_date": "2009-01-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-04-02",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flash Player",
+"label_alias": [
+"Flash Player"
+],
+"cycle": "32.0",
+"release_date": "1996-01-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-12-31",
+"end_security_support": "",
+"end_extended": "2021-01-12",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flex",
+"label_alias": [
+"Flex"
+],
+"cycle": "2",
+"release_date": "2006-06-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-28",
+"end_security_support": "",
+"end_extended": "2013-06-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Flex",
+"label_alias": [
+"Flex"
+],
+"cycle": "3",
+"release_date": "2008-02-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-02-28",
+"end_security_support": "",
+"end_extended": "2015-02-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Font Folio",
+"label_alias": [
+"Font Folio"
+],
+"cycle": "11.1",
+"release_date": "1995-03-13",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Designer",
+"label_alias": [
+"Form Designer"
+],
+"cycle": "5",
+"release_date": "2003-01-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Manager (all platforms)",
+"label_alias": [
+"Form Manager (all platforms)"
+],
+"cycle": "6",
+"release_date": "2004-07-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-09-30",
+"end_security_support": "",
+"end_extended": "2011-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server",
+"label_alias": [
+"Form Server"
+],
+"cycle": "5",
+"release_date": "2003-01-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server",
+"label_alias": [
+"Form Server"
+],
+"cycle": "5.1",
+"release_date": "2003-09-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server (all platforms)",
+"label_alias": [
+"Form Server (all platforms)"
+],
+"cycle": "6",
+"release_date": "2004-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-06-30",
+"end_security_support": "",
+"end_extended": "2011-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server for Documentum",
+"label_alias": [
+"Form Server for Documentum"
+],
+"cycle": "5.1",
+"release_date": "2003-12-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server for Documentum",
+"label_alias": [
+"Form Server for Documentum"
+],
+"cycle": "6",
+"release_date": "2005-03-31",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-03-31",
+"end_security_support": "",
+"end_extended": "2012-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server for IBM",
+"label_alias": [
+"Form Server for IBM"
+],
+"cycle": "5.1",
+"release_date": "2003-11-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-03-31",
+"end_security_support": "",
+"end_extended": "2010-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Form Server for IBM (all platforms)",
+"label_alias": [
+"Form Server for IBM (all platforms)"
+],
+"cycle": "6",
+"release_date": "2004-12-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-06-30",
+"end_security_support": "",
+"end_extended": "2011-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FormFlow 99 End User Components",
+"label_alias": [
+"FormFlow 99 End User Components"
+],
+"cycle": "2",
+"release_date": "1998-11-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FormFlow 99 TE End User Components",
+"label_alias": [
+"FormFlow 99 TE End User Components"
+],
+"cycle": "3",
+"release_date": "2000-10-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker",
+"label_alias": [
+"FrameMaker"
+],
+"cycle": "2015",
+"release_date": "2015-02-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-05-30",
+"end_security_support": "",
+"end_extended": "2022-05-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker",
+"label_alias": [
+"FrameMaker"
+],
+"cycle": "2017",
+"release_date": "2017-01-31",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-01-31",
+"end_security_support": "",
+"end_extended": "2024-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker",
+"label_alias": [
+"FrameMaker"
+],
+"cycle": "2019",
+"release_date": "2019-08-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-08-22",
+"end_security_support": "",
+"end_extended": "2026-08-22",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker",
+"label_alias": [
+"FrameMaker"
+],
+"cycle": "2020",
+"release_date": "2020-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-09-08",
+"end_security_support": "",
+"end_extended": "2027-09-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker",
+"label_alias": [
+"FrameMaker"
+],
+"cycle": "2022",
+"release_date": "2022-09-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "12",
+"release_date": "2014-01-14",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-01-31",
+"end_security_support": "",
+"end_extended": "2021-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "2015",
+"release_date": "2015-02-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-05-30",
+"end_security_support": "",
+"end_extended": "2022-05-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "2017",
+"release_date": "2017-01-31",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-01-31",
+"end_security_support": "",
+"end_extended": "2024-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "2019",
+"release_date": "2019-08-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-08-22",
+"end_security_support": "",
+"end_extended": "2026-08-22",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "Summer 2020",
+"release_date": "2020-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-09-08",
+"end_security_support": "",
+"end_extended": "2027-09-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe FrameMaker Publishing Server",
+"label_alias": [
+"FrameMaker Publishing Server"
+],
+"cycle": "December 2022",
+"release_date": "2023-01-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Fuse (beta)",
+"label_alias": [
+"Fuse (beta)"
+],
+"cycle": "(beta)",
+"release_date": "2014-03-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-09-13",
+"end_security_support": "",
+"end_extended": "2020-09-13",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Graphics Server",
+"label_alias": [
+"Graphics Server"
+],
+"cycle": "2",
+"release_date": "2002-11-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Graphics Server",
+"label_alias": [
+"Graphics Server"
+],
+"cycle": "2.1",
+"release_date": "2003-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Illustrator Draw",
+"label_alias": [
+"Illustrator Draw"
+],
+"cycle": "4.9.7",
+"release_date": "2021-07-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-01-10",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign Server",
+"label_alias": [
+"InDesign Server"
+],
+"cycle": "CS2",
+"release_date": "2005-11-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-11-30",
+"end_security_support": "",
+"end_extended": "2012-11-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign Server",
+"label_alias": [
+"InDesign Server"
+],
+"cycle": "CS3",
+"release_date": "2007-05-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-05-31",
+"end_security_support": "",
+"end_extended": "2014-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign Server",
+"label_alias": [
+"InDesign Server"
+],
+"cycle": "CS4",
+"release_date": "2009-01-20",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-02-28",
+"end_security_support": "",
+"end_extended": "2016-02-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign Server",
+"label_alias": [
+"InDesign Server"
+],
+"cycle": "CS5",
+"release_date": "2010-04-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-04-12",
+"end_security_support": "",
+"end_extended": "2017-04-12",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe InDesign Server",
+"label_alias": [
+"InDesign Server"
+],
+"cycle": "CS5.5",
+"release_date": "2011-05-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-05-31",
+"end_security_support": "",
+"end_extended": "2018-05-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Central / Central Pro / Personal Edition / AS400",
+"label_alias": [
+"JetForm Central / Central Pro / Personal Edition / AS400"
+],
+"cycle": "5.2",
+"release_date": "1999-07-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Central / Central Pro / Personal Edition / AS400",
+"label_alias": [
+"JetForm Central / Central Pro / Personal Edition / AS400"
+],
+"cycle": "5.3",
+"release_date": "2000-06-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Central / Central Pro / Personal Edition / OS400",
+"label_alias": [
+"JetForm Central / Central Pro / Personal Edition / OS400"
+],
+"cycle": "5.4",
+"release_date": "2001-07-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Design",
+"label_alias": [
+"JetForm Design"
+],
+"cycle": "5.1",
+"release_date": "1997-11-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Design",
+"label_alias": [
+"JetForm Design"
+],
+"cycle": "5.2",
+"release_date": "1998-11-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Design",
+"label_alias": [
+"JetForm Design"
+],
+"cycle": "5.3",
+"release_date": "2000-06-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm E-Process Framework",
+"label_alias": [
+"JetForm E-Process Framework"
+],
+"cycle": "2",
+"release_date": "2000-03-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm E-Process Framework",
+"label_alias": [
+"JetForm E-Process Framework"
+],
+"cycle": "2.0.1",
+"release_date": "2000-06-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Filler / Filler Pro",
+"label_alias": [
+"JetForm Filler / Filler Pro"
+],
+"cycle": "5.1",
+"release_date": "1997-11-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Filler / Filler Pro",
+"label_alias": [
+"JetForm Filler / Filler Pro"
+],
+"cycle": "5.2",
+"release_date": "1999-02-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm FormFlow 99 Form Designer",
+"label_alias": [
+"JetForm FormFlow 99 Form Designer"
+],
+"cycle": "2",
+"release_date": "1998-11-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm FormFlow 99 Form Designer",
+"label_alias": [
+"JetForm FormFlow 99 Form Designer"
+],
+"cycle": "3.1",
+"release_date": "2001-05-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm FormFlow 99 TE Form Designer",
+"label_alias": [
+"JetForm FormFlow 99 TE Form Designer"
+],
+"cycle": "3",
+"release_date": "2000-10-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm InTempo",
+"label_alias": [
+"JetForm InTempo"
+],
+"cycle": "4.0.3",
+"release_date": "1999-10-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm InTempo",
+"label_alias": [
+"JetForm InTempo"
+],
+"cycle": "5",
+"release_date": "2002-02-26",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-03-31",
+"end_security_support": "",
+"end_extended": "2009-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm InTempo",
+"label_alias": [
+"JetForm InTempo"
+],
+"cycle": "5.0.1",
+"release_date": "2002-12-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-03-31",
+"end_security_support": "",
+"end_extended": "2009-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Output Pak for Oracle Applications",
+"label_alias": [
+"JetForm Output Pak for Oracle Applications"
+],
+"cycle": "5.2",
+"release_date": "1999-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Output Pak for Oracle Applications",
+"label_alias": [
+"JetForm Output Pak for Oracle Applications"
+],
+"cycle": "5.3",
+"release_date": "2001-03-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Output Pak for Oracle Applications",
+"label_alias": [
+"JetForm Output Pak for Oracle Applications"
+],
+"cycle": "5.4",
+"release_date": "2001-08-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm ReachForm",
+"label_alias": [
+"JetForm ReachForm"
+],
+"cycle": "1",
+"release_date": "2000-05-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm ReachForm",
+"label_alias": [
+"JetForm ReachForm"
+],
+"cycle": "2",
+"release_date": "2001-05-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm ReachForm",
+"label_alias": [
+"JetForm ReachForm"
+],
+"cycle": "2.1",
+"release_date": "2001-10-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm SAP Output Pak",
+"label_alias": [
+"JetForm SAP Output Pak"
+],
+"cycle": "5.2",
+"release_date": "1999-08-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm SAP Output Pak",
+"label_alias": [
+"JetForm SAP Output Pak"
+],
+"cycle": "5.3",
+"release_date": "2000-10-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Web Output Pak",
+"label_alias": [
+"JetForm Web Output Pak"
+],
+"cycle": "2",
+"release_date": "2001-05-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetForm Web Output Pak for Win NT",
+"label_alias": [
+"JetForm Web Output Pak for Win NT"
+],
+"cycle": "2",
+"release_date": "2000-11-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe JetFrom Web Output Pak",
+"label_alias": [
+"JetFrom Web Output Pak"
+],
+"cycle": "1",
+"release_date": "2000-07-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LeanPrint",
+"label_alias": [
+"LeanPrint"
+],
+"cycle": "1.x",
+"release_date": "2016-07-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-06-01",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Designer",
+"label_alias": [
+"LiveCycle Designer"
+],
+"cycle": "7.x.x",
+"release_date": "2004-12-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Policy Server",
+"label_alias": [
+"LiveCycle Policy Server"
+],
+"cycle": "7.x.x",
+"release_date": "2004-12-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Document Security",
+"label_alias": [
+"LiveCycle Document Security"
+],
+"cycle": "7.x.x",
+"release_date": "2005-02-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Reader Extensions",
+"label_alias": [
+"LiveCycle Reader Extensions"
+],
+"cycle": "7.x.x",
+"release_date": "2005-03-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Barcoded Forms ST",
+"label_alias": [
+"LiveCycle Barcoded Forms ST"
+],
+"cycle": "7.x.x",
+"release_date": "2005-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms",
+"label_alias": [
+"LiveCycle Forms"
+],
+"cycle": "7.x.x",
+"release_date": "2005-06-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Form Manager",
+"label_alias": [
+"LiveCycle Form Manager"
+],
+"cycle": "7.x.x",
+"release_date": "2005-07-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workflow",
+"label_alias": [
+"LiveCycle Workflow"
+],
+"cycle": "7.x.x",
+"release_date": "2005-07-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workflow SDK",
+"label_alias": [
+"LiveCycle Workflow SDK"
+],
+"cycle": "7.x.x",
+"release_date": "2005-07-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for IBM",
+"label_alias": [
+"LiveCycle Forms for IBM"
+],
+"cycle": "7.x.x",
+"release_date": "2005-10-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for FileNet",
+"label_alias": [
+"LiveCycle Forms for FileNet"
+],
+"cycle": "7.x.x",
+"release_date": "2005-11-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for Documentum",
+"label_alias": [
+"LiveCycle Forms for Documentum"
+],
+"cycle": "7.x.x",
+"release_date": "2005-11-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Print",
+"label_alias": [
+"LiveCycle Print"
+],
+"cycle": "7.x.x",
+"release_date": "2006-01-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator Elements",
+"label_alias": [
+"LiveCycle PDF Generator Elements"
+],
+"cycle": "7.x.x",
+"release_date": "2006-01-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator for PostScript",
+"label_alias": [
+"LiveCycle PDF Generator for PostScript"
+],
+"cycle": "7.x.x",
+"release_date": "2006-01-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator Professional",
+"label_alias": [
+"LiveCycle PDF Generator Professional"
+],
+"cycle": "7.x.x",
+"release_date": "2006-01-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Assembler",
+"label_alias": [
+"LiveCycle Assembler"
+],
+"cycle": "7.x.x",
+"release_date": "2006-06-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-06-30",
+"end_security_support": "",
+"end_extended": "2013-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Data Services",
+"label_alias": [
+"LiveCycle Data Services"
+],
+"cycle": "2.5.x",
+"release_date": "2007-05-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-06-30",
+"end_security_support": "",
+"end_extended": "2014-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Barcoded Forms ES",
+"label_alias": [
+"LiveCycle Barcoded Forms ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Designer ES",
+"label_alias": [
+"LiveCycle Designer ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Digital Signatures ES",
+"label_alias": [
+"LiveCycle Digital Signatures ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms ES",
+"label_alias": [
+"LiveCycle Forms ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for Documentum",
+"label_alias": [
+"LiveCycle Forms for Documentum"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for FileNet",
+"label_alias": [
+"LiveCycle Forms for FileNet"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for IBM",
+"label_alias": [
+"LiveCycle Forms for IBM"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Output ES",
+"label_alias": [
+"LiveCycle Output ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator ES Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator ES Please see Knowledge Base article"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Process Management ES",
+"label_alias": [
+"LiveCycle Process Management ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Production Print ES",
+"label_alias": [
+"LiveCycle Production Print ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Reader Extensions ES",
+"label_alias": [
+"LiveCycle Reader Extensions ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Rights Management ES",
+"label_alias": [
+"LiveCycle Rights Management ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workbench ES",
+"label_alias": [
+"LiveCycle Workbench ES"
+],
+"cycle": "8.x.x",
+"release_date": "2007-07-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Data Services ES",
+"label_alias": [
+"LiveCycle Data Services ES"
+],
+"cycle": "2.6.x",
+"release_date": "2008-07-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-09-30",
+"end_security_support": "",
+"end_extended": "2015-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Content Services ES",
+"label_alias": [
+"LiveCycle Content Services ES"
+],
+"cycle": "8.x.x",
+"release_date": "2008-07-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator 3D ES Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator 3D ES Please see Knowledge Base article"
+],
+"cycle": "8.x.x",
+"release_date": "2008-07-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-07-31",
+"end_security_support": "",
+"end_extended": "2014-07-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Business Activity Monitoring ES2",
+"label_alias": [
+"LiveCycle Business Activity Monitoring ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Business Activity Monitoring Extended ES2",
+"label_alias": [
+"LiveCycle Business Activity Monitoring Extended ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Content Services ES2",
+"label_alias": [
+"LiveCycle Content Services ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Data Services ES2",
+"label_alias": [
+"LiveCycle Data Services ES2"
+],
+"cycle": "3.0.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Designer ES2",
+"label_alias": [
+"LiveCycle Designer ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Digital Signatures ES2",
+"label_alias": [
+"LiveCycle Digital Signatures ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle for Documentum ES2",
+"label_alias": [
+"LiveCycle for Documentum ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms ES2",
+"label_alias": [
+"LiveCycle Forms ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for FileNet ES2",
+"label_alias": [
+"LiveCycle Forms for FileNet ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms for IBM ES2",
+"label_alias": [
+"LiveCycle Forms for IBM ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Output ES2",
+"label_alias": [
+"LiveCycle Output ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator 3D ES2 Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator 3D ES2 Please see Knowledge Base article"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator ES2 Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator ES2 Please see Knowledge Base article"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2015-11-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Process Management ES2",
+"label_alias": [
+"LiveCycle Process Management ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Reader Extensions ES2",
+"label_alias": [
+"LiveCycle Reader Extensions ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Rights Management ES2",
+"label_alias": [
+"LiveCycle Rights Management ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workbench ES2",
+"label_alias": [
+"LiveCycle Workbench ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Mosaic ES2",
+"label_alias": [
+"LiveCycle Mosaic ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-11-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Production Print ES2",
+"label_alias": [
+"LiveCycle Production Print ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2009-12-14",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle for SharePoint ES2",
+"label_alias": [
+"LiveCycle for SharePoint ES2"
+],
+"cycle": "9.x.x",
+"release_date": "2010-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Solution Accelerator - Correspondence Management",
+"label_alias": [
+"LiveCycle Solution Accelerator - Correspondence Management"
+],
+"cycle": "9.5.x",
+"release_date": "2010-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Solution Accelerator - Interactive Statements",
+"label_alias": [
+"LiveCycle Solution Accelerator - Interactive Statements"
+],
+"cycle": "9.5.x",
+"release_date": "2010-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Solution Accelerator - Managed Review and Approval",
+"label_alias": [
+"LiveCycle Solution Accelerator - Managed Review and Approval"
+],
+"cycle": "9.5.x",
+"release_date": "2010-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-12-31",
+"end_security_support": "",
+"end_extended": "2016-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Correspondence Management Solution",
+"label_alias": [
+"LiveCycle Correspondence Management Solution"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Data Services ES3",
+"label_alias": [
+"LiveCycle Data Services ES3"
+],
+"cycle": "4.6.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Designer ES3",
+"label_alias": [
+"LiveCycle Designer ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Digital Signatures ES3",
+"label_alias": [
+"LiveCycle Digital Signatures ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES3 Connector for EMC Documentum",
+"label_alias": [
+"LiveCycle ES3 Connector for EMC Documentum"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES3 Connector for IBM Content Manager",
+"label_alias": [
+"LiveCycle ES3 Connector for IBM Content Manager"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES3 Connector for IBM FileNet",
+"label_alias": [
+"LiveCycle ES3 Connector for IBM FileNet"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES3 Connector for Microsoft SharePoint",
+"label_alias": [
+"LiveCycle ES3 Connector for Microsoft SharePoint"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms ES3",
+"label_alias": [
+"LiveCycle Forms ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Output ES3",
+"label_alias": [
+"LiveCycle Output ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator ES3 Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator ES3 Please see Knowledge Base article"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Process Management ES3",
+"label_alias": [
+"LiveCycle Process Management ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Reader Extensions ES3",
+"label_alias": [
+"LiveCycle Reader Extensions ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Rights Management ES3",
+"label_alias": [
+"LiveCycle Rights Management ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workbench ES3",
+"label_alias": [
+"LiveCycle Workbench ES3"
+],
+"cycle": "10.x.x",
+"release_date": "2012-03-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-03-31",
+"end_security_support": "",
+"end_extended": "2019-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Correspondence Management Solution",
+"label_alias": [
+"LiveCycle Correspondence Management Solution"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Data Services ES4",
+"label_alias": [
+"LiveCycle Data Services ES4"
+],
+"cycle": "4.7.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Designer ES4",
+"label_alias": [
+"LiveCycle Designer ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Digital Signatures ES4",
+"label_alias": [
+"LiveCycle Digital Signatures ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES4 Connector for EMC Documentum",
+"label_alias": [
+"LiveCycle ES4 Connector for EMC Documentum"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES4 Connector for IBM Content Manager",
+"label_alias": [
+"LiveCycle ES4 Connector for IBM Content Manager"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES4 Connector for IBM FileNet",
+"label_alias": [
+"LiveCycle ES4 Connector for IBM FileNet"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle ES4 Connector for Microsoft SharePoint",
+"label_alias": [
+"LiveCycle ES4 Connector for Microsoft SharePoint"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms ES4",
+"label_alias": [
+"LiveCycle Forms ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms Pro ES4",
+"label_alias": [
+"LiveCycle Forms Pro ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms Pro ES4 Add-on",
+"label_alias": [
+"LiveCycle Forms Pro ES4 Add-on"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Forms Standard ES4",
+"label_alias": [
+"LiveCycle Forms Standard ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Output ES4",
+"label_alias": [
+"LiveCycle Output ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle PDF Generator ES4 Please see Knowledge Base article",
+"label_alias": [
+"LiveCycle PDF Generator ES4 Please see Knowledge Base article"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Process Management ES4",
+"label_alias": [
+"LiveCycle Process Management ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Reader Extensions ES4",
+"label_alias": [
+"LiveCycle Reader Extensions ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Rights Management ES4",
+"label_alias": [
+"LiveCycle Rights Management ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe LiveCycle Workbench ES4",
+"label_alias": [
+"LiveCycle Workbench ES4"
+],
+"cycle": "11.x.x",
+"release_date": "2013-03-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-03-31",
+"end_security_support": "",
+"end_extended": "2020-03-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Lightroom",
+"label_alias": [
+"Lightroom"
+],
+"cycle": "6.x",
+"release_date": "2017-12-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-10-31",
+"end_security_support": "",
+"end_extended": "2019-02-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Macromedia ColdFusion",
+"label_alias": [
+"Macromedia ColdFusion"
+],
+"cycle": "7.x.x",
+"release_date": "2005-02-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-02-07",
+"end_security_support": "",
+"end_extended": "2012-02-07",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Macromedia Flash Communication Server MX",
+"label_alias": [
+"Macromedia Flash Communication Server MX"
+],
+"cycle": "1",
+"release_date": "2002-07-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-07-09",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Macromedia Flash Communication Server MX",
+"label_alias": [
+"Macromedia Flash Communication Server MX"
+],
+"cycle": "1.5",
+"release_date": "2003-04-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-04-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Macromedia Flex",
+"label_alias": [
+"Macromedia Flex"
+],
+"cycle": "1.5",
+"release_date": "2004-02-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-02-01",
+"end_security_support": "",
+"end_extended": "2011-02-01",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Media Server Extended",
+"label_alias": [
+"Media Server Extended"
+],
+"cycle": "5",
+"release_date": "2012-06-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-06-21",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Media Server Professional",
+"label_alias": [
+"Media Server Professional"
+],
+"cycle": "5",
+"release_date": "2012-06-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-06-21",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Media Server Standard",
+"label_alias": [
+"Media Server Standard"
+],
+"cycle": "5",
+"release_date": "2012-06-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-06-21",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Muse",
+"label_alias": [
+"Muse"
+],
+"cycle": "2018.1",
+"release_date": "2012-05-05",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-03-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Designer",
+"label_alias": [
+"Output Designer"
+],
+"cycle": "5.5",
+"release_date": "2002-12-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Designer",
+"label_alias": [
+"Output Designer"
+],
+"cycle": "5.6",
+"release_date": "2005-12-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-12-31",
+"end_security_support": "",
+"end_extended": "2012-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Designer",
+"label_alias": [
+"Output Designer"
+],
+"cycle": "5.7",
+"release_date": "2009-04-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-06-30",
+"end_security_support": "",
+"end_extended": "2016-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Manager",
+"label_alias": [
+"Output Manager"
+],
+"cycle": "5",
+"release_date": "2003-08-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Manager",
+"label_alias": [
+"Output Manager"
+],
+"cycle": "5.3",
+"release_date": "2005-09-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-01-30",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Pak for mySAP.com",
+"label_alias": [
+"Output Pak for mySAP.com"
+],
+"cycle": "5.5",
+"release_date": "2002-12-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Pak for mySAP.com",
+"label_alias": [
+"Output Pak for mySAP.com"
+],
+"cycle": "5.6",
+"release_date": "2005-12-17",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-12-31",
+"end_security_support": "",
+"end_extended": "2012-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Pak for mySAP.com",
+"label_alias": [
+"Output Pak for mySAP.com"
+],
+"cycle": "5.7",
+"release_date": "2009-04-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-06-30",
+"end_security_support": "",
+"end_extended": "2016-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Output Pak for SAP R/3",
+"label_alias": [
+"Output Pak for SAP R/3"
+],
+"cycle": "5.2",
+"release_date": "1999-01-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Camera",
+"label_alias": [
+"Photoshop Camera"
+],
+"cycle": "iOS: 1.5 Android: 1.4",
+"release_date": "2020-06-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-01-19",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "7",
+"release_date": "2008-08-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-12-16",
+"end_security_support": "",
+"end_extended": "2010-03-04",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "8",
+"release_date": "2009-12-16",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-10-21",
+"end_security_support": "",
+"end_extended": "2011-01-19",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "9",
+"release_date": "2010-10-21",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-09-24",
+"end_security_support": "",
+"end_extended": "2012-12-24",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "10",
+"release_date": "2011-09-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-09-25",
+"end_security_support": "",
+"end_extended": "2013-12-26",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "11",
+"release_date": "2012-09-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-09-27",
+"end_security_support": "",
+"end_extended": "2014-12-23",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "12",
+"release_date": "2013-09-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-09-24",
+"end_security_support": "",
+"end_extended": "2015-12-24",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "13",
+"release_date": "2014-09-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-09-25",
+"end_security_support": "",
+"end_extended": "2017-01-05",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "14",
+"release_date": "2015-09-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-10-07",
+"end_security_support": "",
+"end_extended": "2018-01-05",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "15",
+"release_date": "2016-10-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-07",
+"end_security_support": "",
+"end_extended": "2019-01-02",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2018",
+"release_date": "2017-10-07",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-10-04",
+"end_security_support": "",
+"end_extended": "2020-01-04",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2019",
+"release_date": "2018-10-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-10-06",
+"end_security_support": "",
+"end_extended": "2021-01-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2020",
+"release_date": "2019-10-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-10-10",
+"end_security_support": "",
+"end_extended": "2022-01-09",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2021",
+"release_date": "2020-10-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-10-11",
+"end_security_support": "",
+"end_extended": "2022-12-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2022",
+"release_date": "2021-10-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-10-01",
+"end_security_support": "",
+"end_extended": "2024-01-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2023",
+"release_date": "2022-09-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-10-19",
+"end_security_support": "",
+"end_extended": "2025-01-01",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2024",
+"release_date": "2023-10-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-10-01",
+"end_security_support": "",
+"end_extended": "2025-12-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2025",
+"release_date": "2024-10-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-09-30",
+"end_security_support": "",
+"end_extended": "2026-12-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Elements",
+"label_alias": [
+"Photoshop Elements"
+],
+"cycle": "2026",
+"release_date": "2025-10-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-09-30",
+"end_security_support": "",
+"end_extended": "2027-12-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Photoshop Sketch",
+"label_alias": [
+"Photoshop Sketch"
+],
+"cycle": "4.9.8",
+"release_date": "2021-07-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-01-10",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Clip",
+"label_alias": [
+"Premiere Clip"
+],
+"cycle": "iOS: 2.1.2 Android: 1.1.6.1316",
+"release_date": "2014-10-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-09-17",
+"end_security_support": "",
+"end_extended": "2020-03-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "7",
+"release_date": "2008-08-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-09-30",
+"end_security_support": "",
+"end_extended": "2010-12-26",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "8",
+"release_date": "2009-09-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-09-27",
+"end_security_support": "",
+"end_extended": "2011-12-23",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "9",
+"release_date": "2010-09-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-09-24",
+"end_security_support": "",
+"end_extended": "2012-12-24",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "10",
+"release_date": "2011-09-24",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2012-09-25",
+"end_security_support": "",
+"end_extended": "2013-12-26",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "11",
+"release_date": "2012-09-25",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-09-27",
+"end_security_support": "",
+"end_extended": "2014-12-27",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "12",
+"release_date": "2013-09-27",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-09-28",
+"end_security_support": "",
+"end_extended": "2015-12-28",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "13",
+"release_date": "2014-09-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-09-29",
+"end_security_support": "",
+"end_extended": "2017-01-06",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "14",
+"release_date": "2015-09-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-10-08",
+"end_security_support": "",
+"end_extended": "2018-01-09",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "15",
+"release_date": "2016-10-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-11",
+"end_security_support": "",
+"end_extended": "2019-01-02",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2018",
+"release_date": "2017-10-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-10-04",
+"end_security_support": "",
+"end_extended": "2020-01-06",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2019",
+"release_date": "2018-10-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-10-08",
+"end_security_support": "",
+"end_extended": "2021-01-26",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2020",
+"release_date": "2019-10-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-10-28",
+"end_security_support": "",
+"end_extended": "2022-01-06",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2021",
+"release_date": "2020-10-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-10-08",
+"end_security_support": "",
+"end_extended": "2022-12-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2022",
+"release_date": "2021-10-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-09-30",
+"end_security_support": "",
+"end_extended": "2024-01-17",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2023",
+"release_date": "2022-09-30",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2023-10-19",
+"end_security_support": "",
+"end_extended": "2025-01-01",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2024",
+"release_date": "2023-10-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-10-01",
+"end_security_support": "",
+"end_extended": "2025-12-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2025",
+"release_date": "2024-10-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-09-30",
+"end_security_support": "",
+"end_extended": "2026-12-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Premiere Elements",
+"label_alias": [
+"Premiere Elements"
+],
+"cycle": "2026",
+"release_date": "2025-10-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-09-30",
+"end_security_support": "",
+"end_extended": "2027-12-29",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Presenter",
+"label_alias": [
+"Presenter"
+],
+"cycle": "10",
+"release_date": "2014-06-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-06-22",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Presenter",
+"label_alias": [
+"Presenter"
+],
+"cycle": "11.1",
+"release_date": "2017-09-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-09-03",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Q-Link",
+"label_alias": [
+"Q-Link"
+],
+"cycle": "ALL",
+"release_date": "",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "7.x",
+"release_date": "2004-12-28",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-12-28",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "8.x",
+"release_date": "2006-11-03",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2011-11-03",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "9.x",
+"release_date": "2008-06-23",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2013-06-26",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Reader Extensions Server (all platforms)",
+"label_alias": [
+"Reader Extensions Server (all platforms)"
+],
+"cycle": "6.1",
+"release_date": "2004-06-01",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2009-06-30",
+"end_security_support": "",
+"end_extended": "2011-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "10",
+"release_date": "2010-11-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2015-11-18",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Acrobat Reader",
+"label_alias": [
+"Acrobat Reader",
+"Reader",
+"Adobe Reader"
+],
+"cycle": "11",
+"release_date": "2012-10-15",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2017-10-15",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp",
+"label_alias": [
+"RoboHelp"
+],
+"cycle": "2015",
+"release_date": "2015-02-06",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2020-05-30",
+"end_security_support": "",
+"end_extended": "2022-05-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp",
+"label_alias": [
+"RoboHelp"
+],
+"cycle": "2017",
+"release_date": "2017-01-31",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2022-01-31",
+"end_security_support": "",
+"end_extended": "2024-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp",
+"label_alias": [
+"RoboHelp"
+],
+"cycle": "2019",
+"release_date": "2019-08-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2024-08-22",
+"end_security_support": "",
+"end_extended": "2026-08-22",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp",
+"label_alias": [
+"RoboHelp"
+],
+"cycle": "2020",
+"release_date": "2020-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2025-09-08",
+"end_security_support": "",
+"end_extended": "2027-09-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp",
+"label_alias": [
+"RoboHelp"
+],
+"cycle": "2022",
+"release_date": "2022-09-29",
+"end_sale": "",
+"end_support_full": "",
+"eol": "",
+"end_security_support": "",
+"end_extended": "",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp Server",
+"label_alias": [
+"RoboHelp Server"
+],
+"cycle": "9",
+"release_date": "2011-01-11",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2016-01-31",
+"end_security_support": "",
+"end_extended": "2018-01-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp Server",
+"label_alias": [
+"RoboHelp Server"
+],
+"cycle": "10",
+"release_date": "2016-04-12",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2021-04-11",
+"end_security_support": "",
+"end_extended": "2023-04-11",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe RoboHelp Server",
+"label_alias": [
+"RoboHelp Server"
+],
+"cycle": "RoboHelp Server 11",
+"release_date": "2020-09-08",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2026-09-08",
+"end_security_support": "",
+"end_extended": "2028-09-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Scout",
+"label_alias": [
+"Scout"
+],
+"cycle": "2018 v1.1.3x",
+"release_date": "2013-01-10",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2018-05-08",
+"end_security_support": "",
+"end_extended": "2019-05-08",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Shockwave",
+"label_alias": [
+"Shockwave"
+],
+"cycle": "12.3",
+"release_date": "2005-04-18",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-04-09",
+"end_security_support": "",
+"end_extended": "2022-04-09",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Story CC",
+"label_alias": [
+"Story CC"
+],
+"cycle": "1.x (HTML), 3.0 (Flex)",
+"release_date": "2018-01-22",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2019-01-22",
+"end_security_support": "",
+"end_extended": "2019-01-22",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Web Output Pak",
+"label_alias": [
+"Web Output Pak"
+],
+"cycle": "2",
+"release_date": "2003-11-20",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2008-12-31",
+"end_security_support": "",
+"end_extended": "2010-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Web Output Pak",
+"label_alias": [
+"Web Output Pak"
+],
+"cycle": "2.0.7",
+"release_date": "2009-04-20",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2014-06-30",
+"end_security_support": "",
+"end_extended": "2016-06-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Web Output Pak for SAP",
+"label_alias": [
+"Web Output Pak for SAP"
+],
+"cycle": "2",
+"release_date": "2001-02-19",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2006-12-31",
+"end_security_support": "",
+"end_extended": "2008-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Web Output Pak; using 5.6 JFMerge",
+"label_alias": [
+"Web Output Pak; using 5.6 JFMerge"
+],
+"cycle": "2",
+"release_date": "2003-11-20",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2010-12-31",
+"end_security_support": "",
+"end_extended": "2012-12-31",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Workflow Server",
+"label_alias": [
+"Workflow Server"
+],
+"cycle": "6.1",
+"release_date": "2003-04-04",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-09-30",
+"end_security_support": "",
+"end_extended": "2009-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+},
+{
+"vendor": "adobe",
+"product": "Adobe Workflow Server",
+"label_alias": [
+"Workflow Server"
+],
+"cycle": "6.2",
+"release_date": "2003-09-09",
+"end_sale": "",
+"end_support_full": "",
+"eol": "2007-09-30",
+"end_security_support": "",
+"end_extended": "2009-09-30",
+"status": "",
+"category": "software-versioned",
+"source": "adobe",
+"url": "https://helpx.adobe.com/support/programs/eol-matrix.html"
+}
+]

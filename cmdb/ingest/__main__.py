@@ -7,6 +7,8 @@
   python -m cmdb.ingest --fetch --only citrix          # citrix.com product lifecycle matrix
   python -m cmdb.ingest --fetch --only trellix         # trellix.com end-of-life tables (software + hardware)
   python -m cmdb.ingest --fetch --only sunoracle       # Sun / Oracle hardware EOSL dates (Park Place, ~20 s)
+  python -m cmdb.ingest --fetch --only wikipedia       # MATLAB and Autodesk release lists (no end-of-life dates)
+  python -m cmdb.ingest --fetch --only adobe           # Adobe support periods (helpx.adobe.com, needs curl)
   python -m cmdb.ingest --fetch --only eoslai          # EOSL.ai: ~3,800 families, ~15 min; --eosl-vendors Cisco Dell for a subset
   python -m cmdb.ingest --fetch --only eolnetwork --eol-vendors cisco aruba   # new vendors use free-tier listing slots
 
@@ -17,14 +19,14 @@ import csv
 import sys
 from pathlib import Path
 
-from cmdb.ingest import (apple, cisco, citrix, eolnetwork, eosldate, eoslai, endoflife, ibm, juniper, manual, microsoft, nvidia, redhat,
-                         security, sunoracle, trellix, vmware)
+from cmdb.ingest import (adobe, apple, cisco, citrix, eolnetwork, eosldate, eoslai, endoflife, ibm, juniper, manual, microsoft, nvidia, redhat,
+                         security, sunoracle, trellix, vmware, wikipedia)
 from cmdb.schema import STANDARD_COLUMNS
 
 SOURCES = {
     "endoflife": endoflife, "redhat": redhat, "microsoft": microsoft, "juniper": juniper, "vmware": vmware,
     "ibm": ibm, "apple": apple, "nvidia": nvidia, "cisco": cisco, "eolnetwork": eolnetwork, "eosldate": eosldate,
-    "eoslai": eoslai, "citrix": citrix, "trellix": trellix, "sunoracle": sunoracle, "manual": manual,
+    "eoslai": eoslai, "citrix": citrix, "trellix": trellix, "sunoracle": sunoracle, "wikipedia": wikipedia, "adobe": adobe, "manual": manual,
 }
 # Fetched with --fetch (when no --only is given) but never standardized.
 FETCH_ONLY = {"security": security}
