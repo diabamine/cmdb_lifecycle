@@ -4,7 +4,8 @@ import json
 
 import pytest
 
-from cmdb.ingest import adobe, wikipedia, apple, citrix, sunoracle, trellix, eolnetwork, eosldate, eoslai, endoflife, ibm, manual, microsoft, redhat
+from cmdb.matching import match_rows
+from cmdb.ingest import switchchecker, adobe, wikipedia, apple, citrix, sunoracle, trellix, eolnetwork, eosldate, eoslai, endoflife, ibm, manual, microsoft, redhat
 from cmdb.ingest.__main__ import main
 from cmdb.ingest.common import CollectorError, iso, month_end, rec, vendor_rows
 from cmdb.schema import STANDARD_COLUMNS
@@ -70,7 +71,7 @@ def test_duplicate_cycles_get_unique_ids():
     records = [rec("juniper", "EX4200", "EX4200", "s", "u", eol="2020-01-01"),
                rec("juniper", "EX4200", "EX4200", "s", "u", eol="2021-01-01")]
     ids = [r["id"] for r in vendor_rows(records, source="juniper")]
-    assert ids == ["v:juniper:EX4200@EX4200", "v:juniper:EX4200@EX4200#2"]
+    assert ids == ["v:juniper:EX4200@EX4200", "v:juniper:EX4200#2@EX4200"]     # different dates = a second notice = its own product
 
 
 def test_date_helpers():
@@ -119,9 +120,25 @@ def test_eolnetwork_groups_skus():
     records = eolnetwork.to_records("acme", rows)
     assert len(records) == 2
     grouped = next(r for r in records if r["sku_count"] == 2)
-    assert grouped["product"] == "Series X (EOS 2020-01-01, EOL 2025-01-01; 2 SKUs)" and grouped["label_alias"][:2] == ["A1", "A2"]
+    assert (grouped["product"], grouped["cycle"]) == ("Series X", "A1") and grouped["label_alias"][:2] == ["A1", "A2"]
+    assert (grouped["end_sale"], grouped["eol"]) == ("2020-01-01", "2025-01-01")
     standard = vendor_rows(records, source="eol.network")
     assert {r["is_eol"] for r in standard} == {"", "true"} and standard[0]["source"] == "eol.network"
+
+
+def test_eolnetwork_names_carry_no_dates():
+    base = {"applicable_series": ["Series X"], "category": "hardware"}
+    rows = [{**base, "product_id": "A1", "product_name": "Switch A1", "last_date_of_support": "2025-01-01"},
+            {**base, "product_id": "A2", "product_name": "Switch A2", "last_date_of_support": "2025-01-01"},
+            {**base, "product_id": "B1", "product_name": "Switch B1", "last_date_of_support": "2027-01-01"},
+            {**base, "product_id": "B2", "product_name": "Switch B2", "last_date_of_support": "2027-01-01"},
+            {"product_id": "C1", "product_name": "Switch C1 End of Sale March 31, 2018"},
+            {"product_id": "D1", "product_name": "EOS:01/15/06(PB 2970) Power module"}]
+    standard = vendor_rows(eolnetwork.to_records("acme", rows), source="eol.network")
+    assert sorted((r["product"], r["version"], r["end_sale"], r["eol"]) for r in standard) == [
+        ("Power module", "D1", "2006-01-15", ""), ("Series X", "A1", "", "2025-01-01"), ("Series X", "B1", "", "2027-01-01"),
+        ("Switch C1", "C1", "2018-03-31", "")]
+    assert len({r["product_id"] for r in standard}) == 4        # two date groups of one series stay apart
 
 
 def test_eolnetwork_fetch_skipped_without_key(tmp_path, monkeypatch, capsys):
@@ -329,3 +346,62 @@ def test_adobe_names_and_dates_are_normalized():
     assert adobe.page_date("30/05/2020") == "2020-05-30"
     assert adobe.page_date("02/2019") == "2019-02-28"
     assert adobe.page_date("N/A") == ""
+
+
+SWITCH_PAGE = """
+<table><tr><th>Model</th><th>End-of-Sale Date</th><th>End of Support Date</th></tr>
+  <tr><td>WS-C2960X-24TS-L</td><td>2024-10-30</td><td>Oct 31, 2029</td></tr>
+  <tr><td>N9K-C9396PX</td><td>Not announced</td><td>Not announced</td></tr></table>
+<table><tr><th>Name</th><th>Colour</th></tr><tr><td>x</td><td>y</td></tr></table>"""
+
+
+def test_switchchecker_parses_by_header_and_reads_saved_files(tmp_path, capsys):
+    (row,) = switchchecker.parse_page(SWITCH_PAGE, "cisco", "cisco")           # undated rows and unrelated tables are dropped
+    assert (row["product"], row["end_sale"], row["eol"], row["source"]) == ("WS-C2960X-24TS-L", "2024-10-30", "2029-10-31", "router-switch.com")
+    (tmp_path / "routerswitch").mkdir()
+    (tmp_path / "routerswitch" / "cisco.html").write_text(SWITCH_PAGE)
+    switchchecker.fetch(tmp_path, ["cisco"])
+    assert switchchecker.standardize(tmp_path)[0]["source"] == "router-switch.com"
+    (tmp_path / "routerswitch" / "hpe.html").write_text("<p>not the list</p>")
+    with pytest.raises(CollectorError):
+        switchchecker.fetch(tmp_path, ["hpe"])
+
+
+def test_same_cycle_different_notice_keeps_each_notices_part_numbers():
+    records = [rec("cisco", "5500 Series Wireless Controllers", "Switch hardware", "eosl.ai", "u1", aliases=["AIR-CT5520-K9"], eol="2025-01-31"),
+               rec("cisco", "5500 Series Wireless Controllers", "Switch hardware", "eosl.ai", "u2", aliases=["AIR-CT5508-K9"], eol="2023-07-31"),
+               rec("cisco", "5500 Series Wireless Controllers", "Switch hardware", "eosl.ai", "u2", aliases=["AIR-CT5508-K9"], eol="2023-07-31")]  # plain duplicate
+    rows = vendor_rows(records, source="cisco")
+    assert [(r["product_id"], r["eol"]) for r in rows[:1]] == [("v:cisco:5500 Series Wireless Controllers", "2025-01-31")]
+    second = [r for r in rows if r["product_id"].endswith("#2")]
+    assert len(second) == 2 and second[0]["eol"] == "2023-07-31" and "AIR-CT5508-K9" in second[0]["aliases"].split("|")
+    assert "AIR-CT5508-K9" not in rows[0]["aliases"].split("|")
+
+
+def test_eolnetwork_shared_series_name_goes_to_review():
+    base = {"applicable_series": ["Series X"], "category": "hardware"}
+    rows = [{**base, "product_id": f"{group}{n}", "product_name": f"Switch {group}{n}", "last_date_of_support": eol}
+            for group, eol in (("AB-10", "2025-01-01"), ("CD-20", "2027-01-01")) for n in (1, 2)]
+    catalog = vendor_rows(eolnetwork.to_records("acme", rows), source="eol.network")
+    series, sku = match_rows([{"vendor": "acme", "product": "Series X", "version": ""},
+                              {"vendor": "acme", "product": "CD-202", "version": ""}], catalog)
+    assert series["match_confidence"] < 90 and series["review"]
+    assert sku["eol_date"] == "2027-01-01" and not sku["review"]
+
+
+def test_hp_glued_to_the_model_number_is_optional():
+    catalog = [{"product_id": "x", "source": "eosl.date", "vendor": "hewlettpackardenterprise", "product": "HP9000 RP5470",
+                "version": "HP9000 RP5470", "eol": "2006-02-01"}]
+    queries = [{"vendor": "HP", "product": name, "version": ""} for name in ("9000 RP5470", "HP9000 RP5470", "HP 9000 RP5470")]
+    assert [r["product_id"] for r in match_rows(queries, catalog)] == ["x"] * 3
+
+
+def test_sun_is_optional_in_sunfire_names():
+    catalog = [{"product_id": name, "source": "parkplace", "vendor": "oracle", "product": name, "version": name, "eol": eol}
+               for name, eol in (("SunFire 280R 1-Way", "2011-04-04"), ("SunFire 280R 2-Way", "2011-04-01"),
+                                 ("SunFire V100", "2012-01-01"))]
+    queries = [{"vendor": "Sun", "product": name, "version": ""} for name in ("Fire 280R", "Fire280R", "Fire V100", "FireV100")]
+    rows = match_rows(queries, catalog)
+    assert [r["matched_product"].startswith("SunFire 280R") for r in rows[:2]] == [True, True]
+    assert all(r["match_confidence"] < 90 and r["review"] for r in rows[:2])          # two configurations
+    assert [(r["matched_product"], r["review"]) for r in rows[2:]] == [("SunFire V100", "")] * 2
