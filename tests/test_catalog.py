@@ -1,7 +1,8 @@
 import csv
 from pathlib import Path
 
-from cmdb.catalog import build_catalog, clean_date, clean_vendor, load_catalog, write_catalog
+from cmdb.catalog import build_catalog, clean_date, clean_vendor, load_catalog, write_catalog, clean_row, split_name
+from cmdb.matching.normalize import norm_vendor
 from cmdb.schema import STANDARD_COLUMNS
 
 FIXTURES = Path(__file__).parent / "fixtures" / "standard"
@@ -85,3 +86,42 @@ def test_write_and_load_roundtrip(tmp_path):
     write_catalog(rows, out)
     assert load_catalog(out) == rows
     assert list(rows[0]) == STANDARD_COLUMNS
+
+
+def test_vendor_and_release_year_move_out_of_the_product_name():
+    def name(vendor, product, version, category="os-or-app"):
+        row = split_name(clean_row({"source": "microsoft", "vendor": vendor, "product": product, "version": version,
+                                    "category": category, "product_id": f"v:{vendor}:{product}"}))
+        return row["vendor"], row["product"], row["version"], row["product_id"]
+
+    assert name("microsoft", "Microsoft PowerPoint 2020", "Microsoft PowerPoint 2020") == (
+        "microsoft", "PowerPoint", "2020", "v:microsoft:PowerPoint")
+    assert name("microsoft", "SQL Server 2019", "Service Pack 1")[1:3] == ("SQL Server", "2019 Service Pack 1")
+    assert name("microsoft", "Excel 2016 for Mac", "Excel 2016 for Mac")[1:3] == ("Excel for Mac", "2016")
+    assert name("", "Apache Hop", "2.0")[:2] == ("apache", "Hop")
+    # left alone: another product's year, a generic remainder, hardware model numbers
+    assert name("microsoft", "Defender for Windows Server 2016", "x")[1] == "Defender for Windows Server 2016"
+    assert name("amazon", "Amazon Linux", "2023")[1] == "Amazon Linux"
+    assert name("cisco", "ISR 1921", "ISR 1921", "hardware")[1:3] == ("ISR 1921", "ISR 1921")
+
+
+def test_aruba_hp_and_hpe_are_one_vendor():
+    for name in ("Aruba", "Aruba Networks", "HP", "HPE", "Hewlett-Packard", "HPE Aruba Networking"):
+        assert clean_vendor(name) == norm_vendor(name) == "hewlettpackardenterprise", name
+    row = split_name({"source": "eol.network", "vendor": "hewlettpackardenterprise", "product": "HP 1810-48G Switch",
+                      "version": "J9660A", "category": "hardware", "product_id": "v:aruba:x", "aliases": ""})
+    assert (row["product"], row["aliases"]) == ("1810-48G Switch", "HP 1810-48G Switch")
+
+
+def test_esu_dates_stay_with_their_release_year(tmp_path):
+    rows = [dict(source="microsoft", vendor="microsoft", product=f"SQL Server {year}", version=version, eol=eol,
+                 product_id=f"v:microsoft:SQL Server {year}", category="software")
+            for year, version, eol in (("2016", "Original Release", "2018-01-10"),
+                                       ("2016", "Extended Security Updates Year 3", "2029-07-17"),
+                                       ("2019", "SQL Server 2019", "2030-01-08"))]
+    with open(tmp_path / "microsoft.csv", "w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=STANDARD_COLUMNS)
+        writer.writeheader()
+        writer.writerows(rows)
+    built = {(r["product"], r["version"]): r["end_extended"] for r in build_catalog(tmp_path)}
+    assert built == {("SQL Server", "2016"): "2029-07-17", ("SQL Server", "2019"): ""}

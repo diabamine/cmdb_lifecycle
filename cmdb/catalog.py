@@ -29,8 +29,10 @@ CORP_WORDS = {
 }
 VENDOR_SYNONYMS = {
     "msft": "microsoft", "rh": "redhat", "orcl": "oracle", "sun": "oracle", "sun microsystems": "oracle", "pgdg": "postgresql", "asf": "apache",
-    "hpe": "hewlett packard enterprise", "hp": "hewlett packard",
 }
+# HP, HPE, Hewlett-Packard and Aruba (HPE's networking brand) are one vendor, alone or combined ("HPE Aruba Networking")
+_HPE = r"(?:aruba(?: networking)?|hpe|hp|hewlett packard(?: enterprise)?)"
+HPE_ALIASES = re.compile(rf"\b{_HPE}(?: {_HPE})*\b")
 
 
 def collapse_spaces(text):
@@ -58,7 +60,7 @@ def clean_vendor(vendor):
     # Any punctuation (including ".") is a separator
     words = re.sub(r"[^a-z0-9]+", " ", ascii_text).split()
     words = [VENDOR_SYNONYMS.get(w, w) for w in words if w not in CORP_WORDS]
-    key = " ".join(words).replace("red hat", "redhat").replace(" ", "")
+    key = HPE_ALIASES.sub("hewlett packard enterprise", " ".join(words)).replace("red hat", "redhat").replace(" ", "")
     # A vendor made only of filler words (e.g. "The Software Foundation") keeps its plain lowercase form
     return key or vendor.lower()
 
@@ -68,6 +70,64 @@ def clean_aliases(aliases, product):
     names.discard("")
     names.discard(product)
     return "|".join(sorted(names))
+
+
+# A name must not repeat what has its own column: the vendor, and the release year of a software product.
+BRANDS = ("amazon", "apache", "apple", "google", "hashicorp", "ibm", "microsoft", "mozilla", "oracle", "red hat", "vmware")
+# What is left without the vendor says nothing about the product ("Amazon Linux" is not "Linux"): keep the full name.
+GENERIC_NAMES = {"linux", "enterprise linux", "server", "database", "java", "tv", "watch", "os", "http server", "web server",
+                 "business intelligence"}
+# "PowerPoint 2019", "SQL Server 2008 R2", "Excel 2016 for Mac" (not "... for Windows Server 2016": another product's year)
+NAME_YEAR = re.compile(r"^(?P<name>.+?)\s+(?P<year>(?:19|20)\d\d(?: R[23])?)(?P<platform> for Mac)?$")
+# cycle labels that only mean "this release": anything else in the version column is a real version and is left alone
+CYCLE_LABEL = re.compile(r"^(?:Original Release|Service Pack|Update|Feature Pack)\b")
+
+
+def split_vendor(product, vendor):
+    """(vendor, product without the vendor). An empty vendor is filled when the name starts with a well-known brand."""
+    words = product.split()
+    for size in range(min(3, len(words) - 1), 0, -1):
+        head, rest = " ".join(words[:size]), " ".join(words[size:])
+        key = clean_vendor(head)
+        if key == vendor or (not vendor and head.lower() in BRANDS):
+            usable = len(rest) >= 3 and rest[0].isalnum() and re.search("[A-Za-z]", rest) and rest.lower() not in GENERIC_NAMES
+            return key, rest if usable else product
+    return vendor, product
+
+
+def split_year(product, version, category):
+    """(product, version) with a trailing release year moved from the name to the version."""
+    found = NAME_YEAR.match(product)
+    if not found or category == "hardware" or re.search(r"\b(?:for|on) (?!Mac\b)", found["name"]):
+        return product, version
+    if version.endswith(product):                    # the source repeats the name as the version
+        version = found["year"]
+    elif CYCLE_LABEL.match(version):
+        version = found["year"] if version == "Original Release" else f"{found['year']} {version}"
+    else:
+        return product, version
+    return found["name"] + (found["platform"] or ""), version
+
+
+def split_name(row, taken=frozenset()):
+    """Move vendor and release year out of the product name. The old name stays as an alias; releases that now share
+    a name ("Excel 2016", "Excel 2019") become cycles of one product.
+    `taken` holds (source, lower-case name) of every product: "Amazon Elasticsearch" keeps its vendor because the
+    same source lists "Elasticsearch" as another product."""
+    original = row["product"]
+    row["vendor"], product = split_vendor(original, row["vendor"])
+    if product != original and (row["source"], product.lower()) in taken:
+        product = original
+    renamed_version = row["version"]
+    if renamed_version == original:
+        renamed_version = product
+    product, version = split_year(product, renamed_version, row["category"])
+    if product == original:
+        return row
+    if version != renamed_version:                   # a year moved: releases of one product share one id
+        row["product_id"] = f"{row['product_id'].split(':')[0]}:{row['vendor']}:{product}"
+    row.update(product=product, version=version, aliases=clean_aliases(f"{row['aliases']}|{original}", product))
+    return row
 
 
 def clean_row(raw):
@@ -149,7 +209,9 @@ def read_standard_files(standard_dir):
 def build_catalog(standard_dir):
     rows = [clean_row(raw) for raw in read_standard_files(standard_dir)]
     rows = [row for row in rows if row["product"]]
-    rows = fold_esu_rows(rows)
+    taken = {(row["source"], row["product"].lower()) for row in rows}
+    rows = fold_esu_rows(rows)      # before split_name: ESU dates belong to one release year, not to the merged product
+    rows = [split_name(row, taken) for row in rows]
     rows = dedupe(rows)
     # Sorted output keeps git diffs small between rebuilds
     rows.sort(key=lambda r: (r["source"], r["product_id"], r["version"]))
