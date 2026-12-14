@@ -7,7 +7,7 @@ from pathlib import Path
 
 from rapidfuzz import fuzz, process
 
-from cmdb.matching.index import CatalogIndex, build_index
+from cmdb.matching.index import CatalogIndex, build_index, compact
 from cmdb.matching.lifecycle import (CYCLE_PROBLEMS, days_to_eol, lifecycle_status, match_cycle, newer_cycle,
                                      resolve_cycle, source_mismatch)
 from cmdb.matching.normalize import (GENERIC_VENDORS, digit_tokens, name_candidates, norm, norm_vendor,
@@ -65,6 +65,12 @@ def pick_product(index, ids, vendor_key):
     return ids[0]
 
 
+def shared_name(index, ids, product_id):
+    """One source lists several products under this name (date groups of a series): which one is meant is a guess."""
+    chosen = index.products[product_id]
+    return sum((index.products[i]["source"], index.products[i]["vendor"]) == (chosen["source"], chosen["vendor"]) for i in ids) > 1
+
+
 def find_alias(query, vendor_key, aliases):
     product_key = norm(query.get("product"))
     return aliases.get((vendor_key, product_key)) or aliases.get(("", product_key))
@@ -72,9 +78,11 @@ def find_alias(query, vendor_key, aliases):
 
 def find_exact(index, kinds, vendor_key, trace):
     for candidate, kind in kinds.items():
-        if candidate not in index.names:
+        ids, spaced = index.names.get(candidate), False
+        if not ids and kind in ("raw", "cleaned"):          # "Fire280R" == "Fire 280R"
+            ids, spaced = index.compact.get(compact(candidate)), True
+        if not ids:
             continue
-        ids = index.names[candidate]
         product_id = pick_product(index, ids, vendor_key)
         product = index.products[product_id]
         if kind == "rollup-lang" and product["category"] in ("os", "lang", "device"):
@@ -84,6 +92,10 @@ def find_exact(index, kinds, vendor_key, trace):
         if trace is not None:
             trace["exact"] = (candidate, sorted(ids))
         confidence = RULE_CONFIDENCE.get(kind, 98 if len(ids) == 1 else 93)
+        if shared_name(index, ids, product_id):
+            confidence = min(confidence, AUTO - 1)
+        if spaced:
+            confidence = min(confidence, RULE_CONFIDENCE["rule"])
         method = "exact" if kind == "raw" else "exact+" + kind.replace("-lang", "").replace("vstrip", "cleaned")
         return product_id, method, confidence
     return None
@@ -112,6 +124,8 @@ def find_fuzzy(index, kinds, vendor_key, trace):
             if vendor_key and product["vendor"]:
                 bonus = 4 if vend_ok(norm_vendor(product["vendor"]), vendor_key) else -6
             score = raw_score - fuzzy_penalty(candidate, key)
+            if shared_name(index, index.names[key], product_id):
+                score = min(score, AUTO - 1 - max(bonus, 0))
             if trace is not None:
                 trace["fuzzy"].append((key, product["name"], raw_score, bonus, score + bonus))
             if not best or score + bonus > best[1]:
@@ -156,7 +170,8 @@ def find_tokens(index, kinds, vendor_key, trace):
             product_id = pick_product(index, index.names[key], vendor_key)
             vendor = index.products[product_id]["vendor"]
             bonus = (4 if vend_ok(norm_vendor(vendor), vendor_key) else -6) if vendor_key and vendor else 0
-            total = min(score + bonus, AUTO - 1) if anchored else score + bonus
+            ambiguous = anchored or shared_name(index, index.names[key], product_id)
+            total = min(score + bonus, AUTO - 1) if ambiguous else score + bonus
             if trace is not None:
                 trace["tokens"].append((key, round(explained, 2), round(extra, 2), round(total, 1)))
             if not best or total > best[1]:

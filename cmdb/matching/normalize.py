@@ -9,8 +9,10 @@ from rapidfuzz import fuzz
 CORP = {"inc", "corp", "corporation", "ltd", "llc", "bv", "nv", "foundation", "the", "software", "systems",
         "company", "co", "gmbh", "sa", "by", "group", "global", "development", "project", "organization",
         "international", "networks", "technologies", "technology", "incorporated", "limited", "plc", "ag"}
-VENDOR_SYNONYMS = {"msft": "microsoft", "rh": "redhat", "orcl": "oracle", "sun": "oracle", "sun microsystems": "oracle", "pgdg": "postgresql", "asf": "apache",
-                   "hpe": "hewlett packard enterprise", "hp": "hewlett packard"}
+VENDOR_SYNONYMS = {"msft": "microsoft", "rh": "redhat", "orcl": "oracle", "sun": "oracle", "sun microsystems": "oracle", "pgdg": "postgresql", "asf": "apache"}
+# HP, HPE, Hewlett-Packard and Aruba (HPE's networking brand) are one vendor, alone or combined ("HPE Aruba Networking")
+_HPE = r"(?:aruba(?: networking)?|hpe|hp|hewlett packard(?: enterprise)?)"
+HPE_ALIASES = re.compile(rf"\b{_HPE}(?: {_HPE})*\b")
 # Packagers / placeholders that carry no vendor signal ("Ubuntu Developers" says nothing about the product).
 GENERIC_VENDORS = {"ubuntudevelopers", "debianmaintainers", "internal", "acmeit", "unknown", "na"}
 
@@ -73,7 +75,7 @@ def norm_vendor(vendor):
     words = [VENDOR_SYNONYMS.get(w, w) for w in words if w not in CORP]
     if not words:
         return ""
-    return " ".join(words).replace("red hat", "redhat").replace(" ", "")
+    return HPE_ALIASES.sub("hewlett packard enterprise", " ".join(words)).replace("red hat", "redhat").replace(" ", "")
 
 
 def vend_ok(a, b):
