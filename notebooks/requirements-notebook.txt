@@ -1,0 +1,6 @@
+# Only for the BERTopic section (9) of matching_walkthrough.ipynb; the rest needs requirements.txt only.
+# The families are clustered on TF-IDF vectors (scikit-learn), so no embedding model is downloaded or run.
+# Note: bertopic itself still lists sentence-transformers (and so torch) as a dependency; on a CPU-only machine or a
+# small disk install the CPU build first:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+bertopic>=0.17
+nbformat>=4.2          # plotly needs it to draw the maps in the notebook
