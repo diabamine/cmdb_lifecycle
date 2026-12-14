@@ -167,27 +167,48 @@ def replace_vendor_records(raw_dir: Path, vendor: str, records: list, owns=None)
     print(f"{vendor}: {len(records)} records -> {path}")
 
 
+def split_notices(recs: list) -> list[list]:
+    """Records of one (vendor, product) -> parts. Two records with the same cycle but different dates are two notices
+    (e.g. the 5508 and the 5520 controllers, both filed under "5500 Series Wireless Controllers" / "Switch hardware"):
+    putting them in one product would let the catalog keep one date for both. Identical dates are plain duplicates and stay together."""
+    parts = []
+    for r in recs:
+        dates = (r.get("end_sale"), r.get("end_support_full"), r.get("eol"))
+        for part in parts:
+            same = [o for o in part if o["cycle"] == r["cycle"]]
+            if all((o.get("end_sale"), o.get("end_support_full"), o.get("eol")) == dates for o in same):
+                part.append(r)
+                break
+        else:
+            parts.append([r])
+    return parts
+
+
 def vendor_rows(records: list, source=None):
-    """Raw vendor-feed records -> STANDARD rows. source=None keeps each record's own source (manual:<file>)."""
+    """Raw vendor-feed records -> STANDARD rows. source=None keeps each record's own source (manual:<file>).
+
+    A notice that collides with another one of the same product and cycle but has other dates becomes its own product
+    (id suffix #2, #3 ...) with its own part numbers as aliases, so a SKU resolves to the dates of ITS notice."""
     groups = {}
     for r in records:
-        groups.setdefault((r["vendor"], r["product"]), []).append(r)
+        groups.setdefault((r["vendor"], r["product"], r.get("group", "")), []).append(r)
     rows = []
-    for (vendor, product), recs in groups.items():
-        aliases = [product, *(a for r in recs for a in r.get("label_alias", []))]
-        aliases.append(f"{vendor} {product}")
-        aliases.append(product.removeprefix("Microsoft "))        # "Office 2016" == "Microsoft Office 2016"
-        if vendor == "microsoft":
-            aliases.append("Microsoft " + product.removeprefix("Microsoft "))
-        alias_text = join_aliases(aliases, exclude=product)
-        for r in recs:
-            rows.append(standard_row(
-                product_id=f"v:{vendor}:{product}", source=source or r["source"], vendor=vendor, product=product,
-                aliases=alias_text, category=r.get("category", ""), version=r["cycle"],
-                release_date=day(r.get("release_date")), end_sale=day(r.get("end_sale")),
-                end_support=day(r.get("end_support_full")), eol=day(r.get("eol")),
-                end_extended=day(r.get("end_extended")), is_eol="true" if r.get("status") == "obsolete" else "",
-                url=r.get("url", ""), origin=r["source"] if source else ""))
+    for (vendor, product, group), all_recs in groups.items():
+        for n, recs in enumerate(split_notices(all_recs), 1):
+            aliases = [product, *(a for r in recs for a in r.get("label_alias", []))]
+            aliases.append(f"{vendor} {product}")
+            aliases.append(product.removeprefix("Microsoft "))        # "Office 2016" == "Microsoft Office 2016"
+            if vendor == "microsoft":
+                aliases.append("Microsoft " + product.removeprefix("Microsoft "))
+            alias_text = join_aliases(aliases, exclude=product)
+            for r in recs:
+                rows.append(standard_row(
+                    product_id=f"v:{vendor}:{product}" + (f"#{group}" if group else "") + (f"#{n}" if n > 1 else ""), source=source or r["source"], vendor=vendor,
+                    product=product, aliases=alias_text, category=r.get("category", ""), version=r["cycle"],
+                    release_date=day(r.get("release_date")), end_sale=day(r.get("end_sale")),
+                    end_support=day(r.get("end_support_full")), eol=day(r.get("eol")),
+                    end_extended=day(r.get("end_extended")), is_eol="true" if r.get("status") == "obsolete" else "",
+                    url=r.get("url", ""), origin=r["source"] if source else ""))
     return make_ids_unique(rows)
 
 

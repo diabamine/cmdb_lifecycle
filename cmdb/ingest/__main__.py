@@ -20,13 +20,13 @@ import sys
 from pathlib import Path
 
 from cmdb.ingest import (adobe, apple, cisco, citrix, eolnetwork, eosldate, eoslai, endoflife, ibm, juniper, manual, microsoft, nvidia, redhat,
-                         security, sunoracle, trellix, vmware, wikipedia)
+                         security, sunoracle, switchchecker, trellix, vmware, wikipedia)
 from cmdb.schema import STANDARD_COLUMNS
 
 SOURCES = {
     "endoflife": endoflife, "redhat": redhat, "microsoft": microsoft, "juniper": juniper, "vmware": vmware,
     "ibm": ibm, "apple": apple, "nvidia": nvidia, "cisco": cisco, "eolnetwork": eolnetwork, "eosldate": eosldate,
-    "eoslai": eoslai, "citrix": citrix, "trellix": trellix, "sunoracle": sunoracle, "wikipedia": wikipedia, "adobe": adobe, "manual": manual,
+    "eoslai": eoslai, "citrix": citrix, "trellix": trellix, "sunoracle": sunoracle, "wikipedia": wikipedia, "adobe": adobe, "switchchecker": switchchecker, "manual": manual,
 }
 # Fetched with --fetch (when no --only is given) but never standardized.
 FETCH_ONLY = {"security": security}
@@ -50,6 +50,7 @@ def main() -> int:
     parser.add_argument("--out", default="data/standard", type=Path, help="output directory (default: data/standard)")
     parser.add_argument("--eol-vendors", nargs="+", metavar="SLUG", help="eol.network vendors to list with --fetch")
     parser.add_argument("--eosl-vendors", nargs="+", metavar="NAME", help="EOSL.ai vendors to fetch (default: all)")
+    parser.add_argument("--switch-vendors", nargs="+", metavar="SLUG", help="router-switch.com vendor slugs to parse (default: all)")
     parser.add_argument("--nvd", action="store_true", help="with --fetch: also download the full NVD CVE base (~120 MB)")
     args = parser.parse_args()
 
@@ -65,6 +66,8 @@ def main() -> int:
                     module.fetch(args.raw, args.eol_vendors)
                 elif name == "eoslai":
                     module.fetch(args.raw, args.eosl_vendors)
+                elif name == "switchchecker":
+                    module.fetch(args.raw, args.switch_vendors)
                 else:
                     module.fetch(args.raw)
                 if name == "security" and args.nvd:

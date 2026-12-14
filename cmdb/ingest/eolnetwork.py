@@ -32,7 +32,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from cmdb.ingest.common import CollectorError, day, read_json_list, vendor_rows, write_atomic
+from cmdb.ingest.common import CollectorError, day, iso, read_json_list, vendor_rows, write_atomic
 
 # overridable for tests only
 BASE = os.environ.get("EOL_NETWORK_BASE", "https://eol.network").rstrip("/")
@@ -167,6 +167,23 @@ def write_raw(path: Path, rows):
     return hashlib.sha256(content).hexdigest(), len(content)
 
 
+# End-of-sale notes that some vendor descriptions carry in the product name. A date is required: "Arista EOS" is a product.
+_NOTE_DATE = r"(\d\d/\d\d/\d\d|\d\d-\d\d|[A-Z][a-z]+ \d{1,2}, \d{4})(?:\s*\([^)]*\))?"
+EOS_PREFIX = re.compile(rf"^EOS:\s*{_NOTE_DATE}\s*")
+EOS_SUFFIX = re.compile(rf"[,\s]*\b(?:End of Sale(?: Now)?|EOS)[ :]+{_NOTE_DATE}\s*$")
+
+
+def split_end_sale(name):
+    """(name without its end-of-sale note, ISO date). "09-05" is stripped but gives no date: its meaning is ambiguous."""
+    for pattern in (EOS_PREFIX, EOS_SUFFIX):
+        match = pattern.search(name)
+        if match:
+            text = match.group(1)
+            date = datetime.strptime(text, "%m/%d/%y").date().isoformat() if "/" in text else iso(text)
+            return pattern.sub("", name).strip(), date if re.fullmatch(r"\d{4}-\d\d-\d\d", date) else ""
+    return name, ""
+
+
 def to_records(slug, rows):
     """Raw rows -> vendor-feed records; SKUs with the same series, category, status and dates collapse into one record."""
     groups, seen = defaultdict(list), set()
@@ -180,7 +197,8 @@ def to_records(slug, rows):
             series = series[0] if series else ""
         elif not isinstance(series, str):
             series = ""
-        end_sale, end_support = day(r.get("end_of_sale_date")), day(r.get("last_date_of_support"))
+        noted_end_sale = split_end_sale(str(r.get("product_name") or "").strip())[1]
+        end_sale, end_support = day(r.get("end_of_sale_date")) or noted_end_sale, day(r.get("last_date_of_support"))
         # the real field is end_of_sw_maintenance_date; the docs call it end_of_software_support_date
         sw_maintenance = day(r.get("end_of_sw_maintenance_date") or r.get("end_of_software_support_date"))
         product_type, raw_category = str(r.get("product_type") or "").lower(), str(r.get("category") or "").lower()
@@ -192,19 +210,14 @@ def to_records(slug, rows):
         status = "obsolete" if ended_without_date else ""
         groups[(series, category, status, end_sale, sw_maintenance, end_support)].append((pid, r))
 
-    out, labels = [], set()
+    out = []
     for (series, category, status, end_sale, sw_maintenance, end_support), group in groups.items():
         group.sort(key=lambda item: item[0])
         first_pid, first = group[0]
-        name = str(first.get("product_name") or first_pid).strip()
-        # a group is named after its series and dates, not after one arbitrary member SKU
-        if len(group) == 1:
-            label = name
-        else:
-            label = f"{series or name} (EOS {end_sale or 'n/a'}, EOL {end_support or 'n/a'}; {len(group)} SKUs)"
-        if label in labels:
-            label += f" [{first_pid}]"
-        labels.add(label)
+        name = split_end_sale(str(first.get("product_name") or first_pid).strip())[0]
+        # a group is named after its series, not after one arbitrary member SKU; date groups of one series
+        # share the name and are kept apart by the product id (see "group" below)
+        label = name if len(group) == 1 else series or name
         replacements = sorted({str(x.get("replacement_product")) for _, x in group if x.get("replacement_product")})
         source = first.get("source")
         vendor_doc = source.get("url") if isinstance(source, dict) else ""          # the vendor's own publication, if given
@@ -212,8 +225,8 @@ def to_records(slug, rows):
             page = f"{BASE}/{slug}/{first['series_slug']}/{urllib.parse.quote(first_pid, safe='/=')}"
         else:
             page = f"{BASE}/{slug}"
-        record = dict(vendor=slug, product=label, label_alias=list(dict.fromkeys([p for p, _ in group] + [name])),
-                      cycle=label, release_date="", end_sale=end_sale, end_support_full=sw_maintenance, eol=end_support,
+        record = dict(vendor=slug, product=label, group=first_pid, label_alias=list(dict.fromkeys([p for p, _ in group] + [name])),
+                      cycle=first_pid, release_date="", end_sale=end_sale, end_support_full=sw_maintenance, eol=end_support,
                       end_security_support="", end_extended="", status=status, category=category,
                       source=f"{SOURCE}/{slug}", url=vendor_doc or page, sku_count=len(group))
         if replacements:
